@@ -16,6 +16,8 @@ const CampusLanguage = (() => {
     home: ['首页', 'Home'],
     buildings: ['校园建筑', 'Campus Buildings'],
     navigation: ['主导航', 'Main navigation'],
+    versionHistory: ['历史版本', 'Version history'],
+    previousVersion: ['进入 1.1', 'Open 1.1'],
     footerNavigation: ['页脚导航', 'Footer navigation'],
     language: ['网页语言', 'Site language'],
     photoDialog: ['建筑照片', 'Building photo'],

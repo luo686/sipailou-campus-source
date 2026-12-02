@@ -51,7 +51,7 @@ async function openBuildingFlame(opener, english, building) {
     if (!dialog.open) { dispose?.(); return; }
     start.disabled = false;
     start.classList.add('ready');
-    start.onclick = () => {
+    welcome.onclick = () => {
       if (start.disabled || dialog.dataset.phase !== 'welcome') return;
       dialog.dataset.phase = 'reading';
       welcome.hidden = true;

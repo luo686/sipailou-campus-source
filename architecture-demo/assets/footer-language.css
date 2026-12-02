@@ -1,5 +1,7 @@
 .site-footer {
   display: flex;
+  flex-direction: column;
+  gap: 16px;
   align-items: center;
   justify-content: center;
   min-height: 160px;
@@ -58,3 +60,7 @@
 .translation-toggle button[aria-pressed='true'] { color: #202124; font-weight: 500; }
 .translation-toggle button:focus-visible { outline: 2px solid #937342; outline-offset: -2px; }
 @media(prefers-reduced-motion:reduce) { .translation-toggle::before { transition: none; } }
+
+.release-links { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 20px; font-size: 14px; }
+.release-links a { color: inherit; min-height: 40px; display: inline-flex; align-items: center; text-underline-offset: 4px; }
+.release-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }

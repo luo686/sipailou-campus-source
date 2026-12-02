@@ -26,7 +26,7 @@ async function loadHallRuntime(isHall) {
     if (typeof buildHall !== 'function') scripts.push(loadTourScript('hall-model.js?v=3'));
   } else {
     if (typeof makeExistingCampusModel !== 'function') scripts.push(loadTourScript('campus-existing-models.js?v=1'));
-    if (typeof makeCampusBuilding !== 'function') scripts.push(loadTourScript('campus-building-models.js?v=1'));
+    if (typeof makeCampusBuilding !== 'function') scripts.push(loadTourScript('campus-building-models.js?v=5'));
   }
   await Promise.all(scripts);
   return Hall3DVendor.THREE;

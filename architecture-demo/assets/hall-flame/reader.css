@@ -12,6 +12,7 @@
 .flame-welcome h1{max-width:100%;margin:0;color:#1d1d1f;font-size:clamp(30px,7vw,64px);font-weight:600;line-height:1.4;letter-spacing:-.035em;animation:welcome-reveal .45s cubic-bezier(.2,.65,.3,1) both;text-wrap:balance}
 .flame-dialog .flame-start{position:static;inset:auto;margin-top:28px;min-height:48px;padding:12px 30px;border:1px solid #d2d2d7;border-radius:99px;color:#1d1d1f;background:transparent;font:500 15px/1.4 system-ui;opacity:0;visibility:hidden;cursor:pointer}
 .flame-start.ready{visibility:visible;animation:welcome-reveal .3s both}
+.flame-welcome:has(.flame-start.ready){cursor:pointer}
 .welcome-loading{max-width:30ch;color:#86868b;font-size:13px}
 .flame-dialog button:focus-visible{outline:2px solid #0071e3;outline-offset:5px}
 @keyframes welcome-reveal{from{opacity:0;filter:blur(7px);transform:translateY(12px)}to{opacity:1;filter:blur(0);transform:translateY(0)}}
