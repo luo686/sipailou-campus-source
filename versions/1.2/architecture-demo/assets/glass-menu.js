@@ -5,7 +5,7 @@
   const links = [...panel.querySelectorAll('a')];
   const background = [...document.querySelectorAll('#app, .site-footer, .identity, .header-links, .header-search, .bottom-navigation')];
   const english = CampusLanguage.isEnglish;
-  const names = english ? ['Buildings', 'Distinguished Alumni', 'Game · Coming soon'] : ['建筑', '杰出校友', '游戏 · 筹备中'];
+  const names = english ? ['Buildings', 'Distinguished Alumni', 'Game · Coming soon', 'Version history'] : ['建筑', '杰出校友', '游戏 · 筹备中', '历史版本'];
   links.forEach((link, index) => { link.textContent = names[index]; });
   panel.setAttribute('aria-label', english ? 'Site navigation' : '栏目导航');
   let opened = false;
