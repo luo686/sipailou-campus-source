@@ -358,11 +358,13 @@ for(const { id, title, short } of albums) {
   $('timeline').append(button);
 }
 
+const shelfSpacing = .22;
+const centerSpacing = .92;
+
 function placeBoxes(gap) {
-  const mobile = width<=600;
   const keep=new Set();
   const base=Math.round(offset);
-  const reach=Math.max(13,Math.ceil(width/size*.5/.135)+2);
+  const reach=Math.max(13,Math.ceil(width/size*.5/shelfSpacing)+2);
   for(let index=base-reach;index<=base+reach;index++) {
     keep.add(index);
     if(!boxes.has(index)) {
@@ -373,13 +375,14 @@ function placeBoxes(gap) {
     const d=index-offset;
     const magnitude=Math.abs(d);
     const sign=Math.sign(d);
-    const turn=segment(magnitude,0,1.22);
-    const spread = magnitude<1 ? magnitude*.62 : .62+(magnitude-1)*.135;
+    const turn=segment(magnitude,0,1.12);
+    const spread = Math.min(magnitude,1)*centerSpacing + Math.max(magnitude-1,0)*shelfSpacing;
     const pack = d>.04 ? step(d,0,1) : 0;
     const retreat = gap*(pack*1.23 - (1-pack)*.57);
     const arc = Math.min(.115, .00067*magnitude*magnitude);
     group.position.set(size*(sign*spread+retreat),shelfY+size*arc,-size*(.03+turn*.51+Math.min(magnitude,10)*.016));
-    const turnBack = d > 0 ? (1-step(d,1,2))*gap*.84 : 0;
+    // A small turn keeps the sleeve beside the opening out of the next sleeve.
+    const turnBack = d > 0 ? (1-step(d,1,2))*gap*.15 : 0;
     group.rotation.set(-.024,-sign*(1.53*turn+turnBack),0);
     group.scale.setScalar(size);
     lip.visible=!(gap>.9 && index===selected);
@@ -472,24 +475,30 @@ function showProfile(person, trigger) {
   const heading = document.createElement('h2');
   heading.id = 'profile-title';
   heading.textContent = person.name;
-  const biography = document.createElement('p');
-  biography.textContent = person.bio;
+  const biography = person.bio.map(text => {
+    const paragraph = document.createElement('p');
+    paragraph.lang = 'zh-CN';
+    paragraph.textContent = text;
+    return paragraph;
+  });
   const relation = document.createElement('h3');
   relation.textContent = ui('与东南大学的关系','University connection');
   const affiliation = document.createElement('p');
+  affiliation.lang = 'zh-CN';
   affiliation.textContent = person.affiliation;
   const content = $('profile-content');
-  content.replaceChildren(heading,biography,relation,affiliation);
+  content.replaceChildren(heading,...biography,relation,affiliation);
   if (person.photo) {
     const portrait = new Image();
     portrait.alt = person.name;
-    portrait.src = (embedded ? '../assets/alumni-portraits/' : '../alumni-vinyl-demo/portraits/') + person.id + '.webp';
+    portrait.src = '../assets/alumni-portraits/' + person.id + '.webp';
     portrait.addEventListener('error', () => portrait.remove(), { once:true });
     content.prepend(portrait);
   }
   if (embedded) content.append(archiveLink(person));
   profile.addEventListener('close', () => trigger.focus({ preventScroll:true }), { once:true });
   profile.showModal();
+  profile.scrollTop = 0;
 }
 function setSpin(value) {
   spin = value;

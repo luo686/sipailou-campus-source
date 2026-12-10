@@ -35,12 +35,12 @@ async function loadHallRuntime(isHall) {
 function hallTourMarkup(building) {
   const hall = building.id === "hall";
   const hallScenes = isEnglish ? [
-    ['Along the central axis', 'Cross the plaza past the fountain toward the auditorium entrance.'],
+    ['Along the central axis', building.intro],
     ['The portico and steps', 'Ionic columns and a triangular pediment frame the entrance.'],
     ['Around the side wing', 'Three floors of classrooms were added to each wing in 1965.'],
     ['Above the copper dome', 'The dome rises about 34 metres above the ground.'],
   ] : [
-    ['沿中轴走近', '穿过中央大道与广场，走向涌泉和礼堂正门。'],
+    ['沿中轴走近', building.intro],
     ['门廊与台阶', '拾阶而上，爱奥尼柱与三角山花构成正面的门廊。'],
     ['绕到礼堂侧翼', '视线沿立面转向侧翼。1965 年，两翼各增建了三层教室。'],
     ['从上方看穹顶', '铜质穹顶最高处距地面约 34 米。'],
@@ -126,9 +126,15 @@ function mountHallTour(tour) {
       if (size) {
         const center = size.y * .43;
         const depth = size.z / 2;
-        views[0].eye = [2, center+5, 45+depth];
-        views[1].eye = [12, center+6, 34+depth*.68];
-        views[2].eye = [32, center+15, 29+depth*.55];
+        if (buildingId === 'liuchao') {
+          views[0].eye = [2, center+1, 22+depth*.3];
+          views[1].eye = [11, center+2, 20+depth*.3];
+          views[2].eye = [18, center+9, 17+depth*.3];
+        } else {
+          views[0].eye = [2, center+5, 45+depth];
+          views[1].eye = [12, center+6, 34+depth*.68];
+          views[2].eye = [32, center+15, 29+depth*.55];
+        }
         views.forEach(view => { view.center = [0, center, 0]; });
       }
     }

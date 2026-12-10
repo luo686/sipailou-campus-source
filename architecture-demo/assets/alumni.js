@@ -29,11 +29,12 @@ function renderAlumniProfile(person) {
   const connection = isEnglish ? 'University connection' : '与学校的关系';
   const sources = t('references');
   const sections = [
-    ['overview', intro, `<p class="lead" lang="zh-CN">${esc(person.bio)}</p>`],
+    ['overview', intro, person.bio.map((paragraph, index) =>
+      `<p${index === 0 ? ' class="lead"' : ''} lang="zh-CN">${esc(paragraph)}</p>`).join('')],
     ['connection', connection, `<p lang="zh-CN">${esc(person.affiliation)}</p>`],
-    ['sources', sources, `<p lang="zh-CN">《东南大学校史沿革与知名校友》</p>
+    ['sources', sources, `<p lang="zh-CN">《校友》</p>
       ${person.source ? `<a href="${sourceUrl(person.source)}" target="_blank" rel="noopener">${isEnglish ? 'Biography source' : '人物资料来源'} ↗</a>` : ''}
-      ${person.photo ? `<a href="${sourceUrl(person.photo)}" target="_blank" rel="noopener">${isEnglish ? 'Portrait source' : '肖像来源'} ↗</a>` : `<p>${isEnglish ? 'Portrait pending verification' : '肖像待核实'}</p>`}`],
+      ${person.photo ? `<a href="${sourceUrl(person.photo)}" target="_blank" rel="noopener">${isEnglish ? 'Portrait source' : '肖像来源'} ↗</a>` : ''}`],
   ];
   document.title = person.name + ' · ' + t('site');
   app.innerHTML = `
@@ -73,6 +74,6 @@ function renderAlumni() {
   const frame = document.createElement('iframe');
   frame.className = 'alumni-records-frame';
   frame.title = title;
-  frame.src = 'alumni-records/index.html?guide&lang=' + (isEnglish ? 'en' : 'zh-CN');
+  frame.src = 'alumni-records/index.html?v=1.3&guide&lang=' + (isEnglish ? 'en' : 'zh-CN');
   app.replaceChildren(frame);
 }

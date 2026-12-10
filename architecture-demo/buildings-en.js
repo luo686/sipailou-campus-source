@@ -3,8 +3,8 @@
 const englishBuildings = {
   "hall": {
     "name": "Grand Auditorium",
-    "intro": "The Grand Auditorium stands on the central axis of Sipailou Campus. Completed in 1931, it hosts university ceremonies and gatherings.",
-    "summary": "The Grand Auditorium stands on the central axis of Sipailou Campus. Completed in 1931, it hosts university ceremonies and gatherings.",
+    "intro": "The Grand Auditorium stands on the central axis of Sipailou Campus. It was a landmark of National Central University and remains a landmark of Southeast University today.",
+    "summary": "The Grand Auditorium stands on the central axis of Sipailou Campus. It was a landmark of National Central University and remains a landmark of Southeast University today.",
     "photoCaption": "Grand Auditorium · Sipailou Campus, Southeast University",
     "facts": [
       {
@@ -27,19 +27,19 @@ const englishBuildings = {
     "sections": [
       {
         "title": "Construction and Expansion",
-        "body": "Zhang Naiyan, the first president of National Central University, raised funds for the auditorium. Palmer & Turner designed it and the Xinjinji Kanghao firm built it. Construction began in March 1930 and stopped when funds ran short. Zhang’s successor, Zhu Jiahua, secured about 510,000 silver dollars, and architecture professor Lu Yujun supervised the resumed work. The auditorium was completed in late April 1931 and hosted the Nationalist government’s first National Convention on 5 May. The original interior covered about 4,320 m² and seated more than 2,700 people. In 1965, three floors of classrooms were added on each side, totalling about 2,544 m²."
+        "body": "Zhang Naiyan, the first president of National Central University, raised funds for the auditorium. Palmer & Turner designed it and the Xinjinji Kanghao firm built it. Construction began in March 1930 and stopped when funds ran short. Zhang’s successor, Zhu Jiahua, secured funding, and architecture professor Lu Yujun supervised the resumed work. The auditorium was completed in late April 1931 and hosted the Nationalist government’s first National Convention on 5 May. The original interior covered about 4,320 m² and seated more than 2,700 people. In 1965, three floors of classrooms were added on each side, totalling about 2,544 m²."
       },
       {
         "title": "Façade and Campus Axis",
-        "body": "The auditorium faces south toward the South Gate and the central avenue. Ionic columns and a triangular pediment frame the portico. Steps lead to three entrances. The octagonal main block rises to a copper dome about 34 m above ground. The university reports about 10,340 m² of floor area. The auditorium and the South Gate stand at opposite ends of the avenue."
+        "body": "Facing south toward the South Gate and Central Avenue, the auditorium has a façade framed by Ionic columns and a pediment. Its Renaissance-style copper dome rises about 34 metres above ground."
       },
       {
         "title": "Restoration and Centenary Features",
-        "body": "In 1994, National Central University alumnus Yu Chi-chung donated US$1.07 million for repairs. For Southeast University’s centenary in 2002, the university renovated the auditorium and added a monument and fountain pool in front. The fountain’s name, Yongquan, refers to a saying about repaying kindness. The auditorium forms part of the protected National Central University site and remains in use for ceremonies and gatherings."
+        "body": "In April 1994, National Central University alumnus Yu Chi-chung of Taiwan donated US$1.07 million to restore the auditorium.\n\nFor Southeast University’s centenary in 2002, a commemorative monument and the Yongquan fountain pool were added in front of the auditorium. The fountain’s name evokes gratitude for the care of parents, the education offered by the university and the support of society."
       },
       {
         "title": "Auditorium Interior",
-        "body": "The original assembly hall has three levels. The upper two use cantilevered reinforced concrete to reduce obstruction from columns. White terrazzo leads into a two-storey lobby with a reception room. Plaster mouldings surround a gridded glass skylight. The exterior uses exposed-aggregate render, carved timber doors, steel windows and imitation stone surrounds. The auditorium appeared in the television series In the Name of the People."
+        "body": "The original assembly hall has three levels. The upper two use cantilevered reinforced concrete to reduce obstruction from columns. White terrazzo leads into a two-storey lobby with a reception room. Plaster mouldings surround a gridded glass skylight. The exterior uses exposed-aggregate render, carved timber doors, steel windows and imitation stone surrounds. The auditorium appeared in the television series In the Name of the People. It served as the main filming location for scenes set in the Handong Provincial People’s Procuratorate."
       }
     ],
     "sourceTitles": [
@@ -74,12 +74,16 @@ const englishBuildings = {
     ],
     "sections": [
       {
-        "title": "Old and New Libraries",
-        "body": "The newer Sipailou Campus Library opened in 1985, south of Mengfang Library. The building to the north, commonly known as the old library, was completed in 1923 and now houses university offices."
+        "title": "The New Library Building",
+        "body": "The new library building at Sipailou Campus was completed in 1985."
       },
       {
         "title": "Collections and Study Spaces",
         "body": "The library has Chinese-language stacks and a periodicals reading room. Readers can borrow and return books at the circulation desk or use the individual and group study areas."
+      },
+      {
+        "title": "Special Collections and Study Rooms",
+        "body": "The library also houses the Li Kwoh-ting Reading Room and Tong Jun’s Studio. Established in honour of alumnus Li Kwoh-ting, the reading room holds his writings and books and journals published in Taiwan on economics, law and related subjects."
       }
     ],
     "sourceTitles": [
@@ -180,12 +184,12 @@ const englishBuildings = {
   },
   "nangao": {
     "name": "Nangao Yuan (Yizi Fang)",
-    "intro": "Nangao Yuan stands on the east side of Sipailou Campus. Its predecessor, Yizi Fang, was completed in 1904 and served for many years as the university’s administrative building.",
-    "summary": "Nangao Yuan stands on the east side of Sipailou Campus. Its predecessor, Yizi Fang, was completed in 1904 and served for many years as the university’s administrative building.",
+    "intro": "Nangao Yuan was originally called Yizi Fang. It dates to 1904, although some accounts give 1909. Named after Nanjing Higher Normal School, a predecessor of Southeast University, it served for many years as an administrative building.",
+    "summary": "Nangao Yuan was originally called Yizi Fang. It dates to 1904, although some accounts give 1909. Named after Nanjing Higher Normal School, a predecessor of Southeast University, it served for many years as an administrative building.",
     "facts": [
       {
         "label": "Completed",
-        "value": "Predecessor completed in 1904. Work on the current building took place in 1933."
+        "value": "Early Yizi Fang completed in 1904 (some accounts give 1909 for its construction); present building remodelled in 1963"
       },
       {
         "label": "Architectural Features",
@@ -203,31 +207,28 @@ const englishBuildings = {
     "sections": [
       {
         "title": "Yizi Fang and University Administration",
-        "body": "Yizi Fang was completed in 1904 during the Sanjiang Normal School period. The original building had two-storey wings, a three-storey centre and a four-storey clock tower. It housed the president’s office through the Nanjing Higher Normal School, National Southeast University and early National Central University periods. The Faculty of Education later used it for teaching and offices. The name Nangao Yuan preserves an abbreviated form of Nanjing Higher Normal School."
+        "body": "The University History Museum dates the completion of Yizi Fang to 1904. The building combined Western arcades with local craftsmanship. Its two-storey wings, three-storey centre and four-storey clock tower formed a silhouette uncommon in Nanjing at the time.\n\nThe president’s office was based here from the Nanjing Higher Normal School period through National Southeast University and the early years of National Central University. It later housed teaching and offices for the Faculty of Education. In the 1950s it housed the administration of the Nanjing Institute of Technology."
       },
       {
         "title": "Renovations",
-        "body": "Nangao Yuan was renovated in 1933. The Nanjing Institute of Technology used it for offices in the 1950s. In 1963 it was remodelled and both wings were extended. The current building has about 5,032 m² of floor area and houses university research and offices. Nanjing lists it as a historic building. Its heritage plaque was installed in 2020."
+        "body": "Nangao Yuan was renovated in 1933 and remodelled on the original site in 1963, taking the form seen today. It has about 5,032 m² of floor area."
       },
       {
-        "title": "Present Façade",
-        "body": "The current brick-and-concrete building is three storeys high, with four storeys in part, and has a pitched roof covered with flat tiles. The front has a raised centre and two wings. Exposed grey brick predominates, with geometric brickwork in places and a pale painted finish at ground level. The central entrance is flanked by rows of windows."
-      },
-      {
-        "title": "Clock Tower and Façade",
-        "body": "The original Yizi Fang had a four-storey clock tower at its centre, rising above its wings and the surrounding campus buildings. The present building retains a raised centre and two wings beneath a continuous pitched roof."
+        "title": "Historical Highlights",
+        "body": "In 1918, the Science Society of China established itself in premises near Yizi Fang at Nanjing Higher Normal School. Its first home in China became an early centre for the development of modern Chinese science.\n\nNangao Yuan has a brick-and-concrete structure and a pitched roof with flat tiles. Its exposed grey brick walls feature geometric brickwork. The façade follows a classical three-part composition and makes sparing use of Roman-style columns, reflecting the practical approach of educational buildings of the 1930s."
       }
     ],
     "sourceTitles": [
       "东南大学校史馆《南高院》",
       "南京市住房保障和房产局《原国立中央大学南高院》",
-      "东南大学四牌楼校区管委会《九处南京市第二批历史建筑完成挂牌》"
+      "东南大学四牌楼校区管委会《九处南京市第二批历史建筑完成挂牌》",
+      "Southeast University History Museum: The Nanjing Office of the Science Society of China"
     ]
   },
   "workshop": {
     "name": "Technological Process Practice Field",
-    "intro": "The former Engineering Workshop of Nanjing Higher Normal School now houses the Southeast University History Museum.",
-    "summary": "The former Engineering Workshop of Nanjing Higher Normal School now houses the Southeast University History Museum.",
+    "intro": "The University History Museum occupies the university’s oldest surviving building, part of the nationally protected former National Central University site. It opened on 3 June 2017, Southeast University’s 115th anniversary, and traces more than a century of university history.",
+    "summary": "The University History Museum occupies the university’s oldest surviving building, part of the nationally protected former National Central University site. It opened on 3 June 2017, Southeast University’s 115th anniversary, and traces more than a century of university history.",
     "facts": [
       {
         "label": "Completed",
@@ -272,8 +273,8 @@ const englishBuildings = {
   },
   "dongnan": {
     "name": "Dongnan Yuan",
-    "intro": "Dongnan Yuan stands in the southeast of the campus. The current teaching building was completed in 1983.",
-    "summary": "Dongnan Yuan stands in the southeast of the campus. The current teaching building was completed in 1983.",
+    "intro": "Dongnan Yuan traces its history to Zhongyi Yuan, completed in 1919 and later home to the National Central University Faculty of Law. The old building was demolished in 1982 and replaced by the present building.",
+    "summary": "Dongnan Yuan traces its history to Zhongyi Yuan, completed in 1919 and later home to the National Central University Faculty of Law. The old building was demolished in 1982 and replaced by the present building.",
     "facts": [
       {
         "label": "Completed",
@@ -295,7 +296,7 @@ const englishBuildings = {
     "sections": [
       {
         "title": "Zhongyi Yuan and the Law School",
-        "body": "The site previously housed Zhongyi Yuan, a two-storey building completed in 1919. After National Central University was established in 1928, its Faculty of Social Sciences became the Faculty of Law. The law faculty occupied the building from 1932 to 1937. The name Dongnan Yuan recalls the university’s earlier name and the site’s location in the southeast of the campus."
+        "body": "The site previously housed Zhongyi Yuan, completed in 1919. After National Central University was established in 1928, its Faculty of Social Sciences became the Faculty of Law.\n\nFrom 1932 to 1937, the law faculty occupied this two-storey building. It took the name Dongnan Yuan, recalling both the university’s earlier name, Southeast University, and its location in the southeast corner of the campus."
       },
       {
         "title": "Reconstruction and Later Use",
@@ -359,8 +360,8 @@ const englishBuildings = {
   },
   "gymnasium": {
     "name": "Southeast University Gymnasium",
-    "intro": "The historic gymnasium opened in 1923 for physical education and training. It also hosted public events and lectures.",
-    "summary": "The historic gymnasium opened in 1923 for physical education and training. It also hosted public events and lectures.",
+    "intro": "Completed in 1923, the Sipailou gymnasium was one of China’s finest university sports halls during the Republican era and remains in use today.",
+    "summary": "Completed in 1923, the Sipailou gymnasium was one of China’s finest university sports halls during the Republican era and remains in use today.",
     "facts": [
       {
         "label": "Completed",
@@ -390,12 +391,15 @@ const englishBuildings = {
       },
       {
         "title": "Lectures and Campus Events",
-        "body": "On 20 April 1924, Indian writer Rabindranath Tagore spoke in the gymnasium, with Xu Zhimo interpreting. Students who travelled from Beijing to Nanjing after the September 1931 Mukden Incident also stayed here. The gymnasium has hosted lectures and campus assemblies and is part of the protected former National Central University site."
+        "body": "On 20 April 1924, Indian writer Rabindranath Tagore spoke in the gymnasium, with Xu Zhimo interpreting. Students who travelled from Beijing to Nanjing after the September 1931 Mukden Incident also stayed here. The gymnasium has hosted lectures and campus assemblies and is part of the protected former National Central University site.\n\nIn 1920, before the gymnasium was built, the American educator John Dewey and the British philosopher Bertrand Russell lectured at Nanjing Higher Normal School. On 1 June 1923, National Southeast University awarded the German philosopher Hans Driesch an honorary doctorate at a graduation ceremony in the gymnasium, where he spoke in acceptance.\n\nAhead of the 1948 London Olympics, the gymnasium served as a training base for the Chinese Olympic delegation. Leading members of the basketball and track and field teams trained here, as reported at the time by the Central Daily News."
       }
     ],
     "sourceTitles": [
       "东南大学四牌楼校区管委会《体育馆》",
-      "东南大学校史馆《体育馆》"
+      "东南大学校史馆《体育馆》",
+      "Southeast University History Museum: Clarifications on University History",
+      "Shen Bao, 4 June 1923",
+      "Southeast University News: The Gymnasium as an Olympic Training Venue"
     ]
   },
   "zhongshan": {
@@ -423,15 +427,15 @@ const englishBuildings = {
     "sections": [
       {
         "title": "School Building and Name",
-        "body": "The site originally housed Zhong’er Yuan, built from 1922 for the affiliated secondary school. The old three-storey building contained 18 classrooms. During the National Central University period it was renamed Zhongshan Yuan in memory of Sun Yat-sen and the name National Fourth Sun Yat-sen University, used in 1927. The name continued after changes in use and reconstruction."
+        "body": "Zhongshan Yuan was preceded by Zhong’er Yuan, built in 1922 as a teaching building for the affiliated secondary school. It had three storeys and 18 classrooms. In the National Central University period, it was renamed Zhongshan Yuan to honour Sun Yat-sen and commemorate the university’s 1927 name, National Fourth Sun Yat-sen University."
       },
       {
-        "title": "Architecture Department and Reconstruction",
-        "body": "After the establishment of the Nanjing Institute of Technology in 1952, the building housed the architecture department. It became a teaching building in 1958. The old building was demolished in 1982 and replaced on the same site in 1983. The new building retained the name Zhongshan Yuan."
+        "title": "Changes to the Building",
+        "body": "After the Nanjing Institute of Technology was established, Zhongshan Yuan housed its Department of Architecture. It became a teaching building in 1958. From the late 1970s, the institute began replacing Zhongshan Yuan and other teaching buildings on their original sites, creating the buildings seen today."
       },
       {
         "title": "Present Layout",
-        "body": "The current building has about 7,433 m² of floor area and is one of the principal teaching buildings on campus. It uses a regular column grid and corridors linking its teaching spaces. A platform provides a route between Zhongshan Yuan and Dongnan Yuan. The two buildings and neighbouring courtyards form a teaching precinct in the southeast of the campus."
+        "body": "The current building has about 7,433 m² of floor area and is one of the principal teaching buildings on campus. It uses a regular column grid and corridors linking its teaching spaces. \n\nA platform provides a route between Zhongshan Yuan and Dongnan Yuan. The two buildings and neighbouring courtyards form a teaching precinct in the southeast of the campus.\n\nThe six-storey building stands east of the South Gate, near the lawn and Zhongda Yuan. Floors one to five house classrooms, and the sixth floor has lecture capture rooms. Students regularly come here for classes and independent study."
       }
     ],
     "sourceTitles": [
@@ -463,7 +467,7 @@ const englishBuildings = {
     "sections": [
       {
         "title": "Kouzifang and the Science Hall",
-        "body": "The predecessor, Kouzifang, was a two-storey building dating to around 1909, during the Liangjiang Normal School period. It housed classrooms, offices, a library and laboratories. A fire destroyed it in 1923. Staff, students, the Rockefeller Foundation and other donors supported the construction of the Science Hall on the same site. Work began in 1924 and finished in 1927. It later housed the Faculty of Science of National Central University."
+        "body": "The predecessor, Kouzifang, was a two-storey building dating to around 1909, during the Liangjiang Normal School period. It housed classrooms, offices, a library and laboratories.\n\nA fire destroyed it in 1923. Staff, students, the Rockefeller Foundation and other donors supported the construction of the Science Hall on the same site. Work began in 1924 and finished in 1927. It later housed the Faculty of Science of National Central University."
       },
       {
         "title": "Names and Academic Uses",
@@ -509,7 +513,7 @@ const englishBuildings = {
       },
       {
         "title": "Departments and Name",
-        "body": "The Department of Biology once used the building for offices, and biologist Bing Zhi worked here. After the restructuring of higher education in 1952, it housed the administration of the Nanjing Institute of Technology. It later took the name Zhongda Yuan in reference to National Central University. It now houses Southeast University’s School of Architecture, which marked its 90th anniversary here in 2017."
+        "body": "The Department of Biology once used the building for offices, and biologist Bing Zhi worked here. After the restructuring of higher education in 1952, it housed the administration of the Nanjing Institute of Technology. \n\nIt later took the name Zhongda Yuan in reference to National Central University. It now houses Southeast University’s School of Architecture, which marked its 90th anniversary here in 2017.\n\nBronze relief portraits of the architects Tong Jun, Yang Tingbao and Liu Dunzhen can be seen near the entrance. The first floor displays architectural models made under Yang Tingbao’s supervision during his time at the Jitai engineering firm."
       },
       {
         "title": "Façade and Surroundings",
@@ -609,8 +613,8 @@ const englishBuildings = {
   },
   "jinling": {
     "name": "Dental Hospital / Jinling Yuan",
-    "intro": "Jinling Yuan was completed in 1937 as the dental teaching and clinical building of National Central University.",
-    "summary": "Jinling Yuan was completed in 1937 as the dental teaching and clinical building of National Central University.",
+    "intro": "Designed by architect Yang Tingbao, Jinling Yuan was begun in 1936 as the dental hospital affiliated with the National Central University medical school. It now houses Southeast University’s School of Electronic Science and Engineering.",
+    "summary": "Designed by architect Yang Tingbao, Jinling Yuan was begun in 1936 as the dental hospital affiliated with the National Central University medical school. It now houses Southeast University’s School of Electronic Science and Engineering.",
     "facts": [
       {
         "label": "Completed",
@@ -626,21 +630,17 @@ const englishBuildings = {
       },
       {
         "label": "Current Use",
-        "value": "Research facilities for the School of Electronic Science and Engineering"
+        "value": "Houses the School of Electronic Science and Engineering"
       }
     ],
     "sections": [
       {
         "title": "Construction and Original Use",
-        "body": "Jinling Yuan was built for teaching and clinical training at the dental hospital affiliated with National Central University. Planning began in 1935, Yang Tingbao designed it in 1936, and the Sanhexing firm completed it in 1937. The building housed classrooms, laboratories and dental clinics for students and clinical training."
+        "body": "Yang Tingbao of the Jitai engineering firm designed the building in 1936, and the Sanhexing construction firm built it before the fall of Nanjing in December 1937. It occupies a site of 1,189 m². Originally the dental hospital affiliated with the National Central University medical school, it later became Jinling Yuan and now houses Southeast University’s School of Electronic Science and Engineering."
       },
       {
         "title": "Structure and Plan",
         "body": "The three-storey building has load-bearing grey-brick walls and concrete beams and slabs. It has a T-shaped plan, an east-facing main entrance and separate wings for teaching and clinical work. A west wing was added in 1960."
-      },
-      {
-        "title": "Later Use and Conservation",
-        "body": "Jinling Yuan later came into teaching and research use and now houses research facilities for the School of Electronic Science and Engineering. The former dental building is part of the protected National Central University site."
       }
     ],
     "sourceTitles": [
@@ -650,8 +650,8 @@ const englishBuildings = {
   },
   "alumni-hall": {
     "name": "Alumni Hall",
-    "intro": "Alumni of National Central University funded the Alumni Hall. It now houses alumni offices and accommodates meetings and events.",
-    "summary": "Alumni of National Central University funded the Alumni Hall. It now houses alumni offices and accommodates meetings and events.",
+    "intro": "The Alumni Hall in the southwest corner of Sipailou Campus opened in 1947. Alumni funded the original single-storey brick-and-timber building as a venue for small meetings and gatherings. The former National Central University Alumni Hall now houses research offices for Southeast University.",
+    "summary": "The Alumni Hall in the southwest corner of Sipailou Campus opened in 1947. Alumni funded the original single-storey brick-and-timber building as a venue for small meetings and gatherings. The former National Central University Alumni Hall now houses research offices for Southeast University.",
     "facts": [
       {
         "label": "Completed",
@@ -667,7 +667,7 @@ const englishBuildings = {
       },
       {
         "label": "Current Use",
-        "value": "Alumni offices, meetings and events"
+        "value": "Southeast University research offices"
       }
     ],
     "sections": [
@@ -676,12 +676,12 @@ const englishBuildings = {
         "body": "Alumni of National Central University funded the original Alumni Hall in 1947. The single-storey brick-and-timber building provided space for reunions and other alumni activities."
       },
       {
-        "title": "Reconstruction and Finishes",
-        "body": "The hall was rebuilt in reinforced concrete in 1986. The present building has three storeys in its main sections and two in part, with a pitched roof, pale grey rendered walls and terrazzo flooring."
+        "title": "Reconstruction and Layout",
+        "body": "The hall was rebuilt in reinforced concrete in 1986. An enclosed corridor connects its two sections. The southern section faces north and has three storeys. The northern section faces east, has two storeys and has an open, east-facing walkway on its north side.\n\nThe small garden to the west contains two plane trees taller than the three-storey building, a row of palms and a koi pond."
       },
       {
         "title": "Alumni Use and Conservation",
-        "body": "The hall now houses alumni offices and provides space for meetings and events. Nanjing lists it as a historic building under the name Former National Central University Alumni Hall."
+        "body": "After reconstruction, the hall provided offices, meeting rooms and event space for the alumni association and other units. It now houses research offices for Southeast University. In July 2018, Nanjing added it to its second register of historic buildings as the former National Central University Alumni Hall."
       }
     ],
     "sourceTitles": [
@@ -692,8 +692,8 @@ const englishBuildings = {
   },
   "wusi": {
     "name": "Wusi Building",
-    "intro": "Wusi Building was completed in 1954 to a design by Yang Tingbao. It contains classrooms, laboratories and offices.",
-    "summary": "Wusi Building was completed in 1954 to a design by Yang Tingbao. It contains classrooms, laboratories and offices.",
+    "intro": "Designed by architect Yang Tingbao, the 1954 Building takes its name from the year it was built. It is a distinctive example of period educational architecture on Sipailou Campus.",
+    "summary": "Designed by architect Yang Tingbao, the 1954 Building takes its name from the year it was built. It is a distinctive example of period educational architecture on Sipailou Campus.",
     "facts": [
       {
         "label": "Completed",
@@ -734,12 +734,12 @@ const englishBuildings = {
   },
   "hehai": {
     "name": "Hehai Yuan",
-    "intro": "Hehai Yuan was completed in 1955 and is used for staff activities and meetings.",
-    "summary": "Hehai Yuan was completed in 1955 and is used for staff activities and meetings.",
+    "intro": "Hehai Yuan is a two-storey brick-and-concrete building from the 1950s. It recalls the early history of what is now Hohai University and is listed as a historic building in Nanjing.",
+    "summary": "Hehai Yuan is a two-storey brick-and-concrete building from the 1950s. It recalls the early history of what is now Hohai University and is listed as a historic building in Nanjing.",
     "facts": [
       {
         "label": "Completed",
-        "value": "1955"
+        "value": "Completed in 1956 according to university records; listed as 1955 in the municipal heritage register"
       },
       {
         "label": "Architectural Features",
@@ -751,13 +751,13 @@ const englishBuildings = {
       },
       {
         "label": "Current Use",
-        "value": "Staff activities and meetings"
+        "value": "Office space"
       }
     ],
     "sections": [
       {
-        "title": "Name and Construction Date",
-        "body": "Hehai Yuan was built in the 1950s. Its name commemorates the Hehai Engineering School, which merged with National Southeast University in 1928. The Nanjing Institute of Technology retained the name Hehai when it built these premises."
+        "title": "Historical Origins",
+        "body": "Zhang Jian founded the Hohai Engineering School in 1915 as China’s first institution of higher education in hydraulic engineering. In 1924 it merged with the engineering division of Southeast University to form Hohai Engineering University. In 1927 it joined National Fourth Sun Yat-sen University, which became National Central University in 1928.\n\nThe site originally held a single-storey building. According to Southeast University’s historical records, the Nanjing Institute of Technology replaced it with the present two-storey building in 1956 and named it Hehai Yuan to commemorate that history."
       },
       {
         "title": "Form and Materials",
@@ -765,18 +765,20 @@ const englishBuildings = {
       },
       {
         "title": "Use and Heritage Listing",
-        "body": "Hehai Yuan now accommodates staff activities and meetings. It is listed as a historic building by Nanjing and marked with a heritage plaque."
+        "body": "In 2010 and 2011, the university strengthened the building against earthquakes and renovated it. The exterior retained its grey brick appearance, while the interior was updated as office space.\n\nIn July 2018, Nanjing added the former Nanjing Institute of Technology Hehai Yuan site (1955) to its second register of historic buildings."
       }
     ],
     "sourceTitles": [
       "南京市住房保障和房产局《原南京工学院河海院旧址》",
-      "搜狐《东南大学九处老建筑入选历史建筑保护名录》"
+      "搜狐《东南大学九处老建筑入选历史建筑保护名录》",
+      "Southeast University History Museum: Teaching Reform at Nanjing Institute of Technology",
+      "Hohai University: University History"
     ]
   },
   "wuwu": {
     "name": "Wuwu Building",
-    "intro": "Wuwu Building was completed in 1955 to a design by Yang Tingbao. It contains classrooms, laboratories and offices.",
-    "summary": "Wuwu Building was completed in 1955 to a design by Yang Tingbao. It contains classrooms, laboratories and offices.",
+    "intro": "Designed by architect Yang Tingbao, the 1955 Building takes its name from the year it was built. It is often paired with the 1954 Building. Both were important teaching buildings of the Nanjing Institute of Technology.",
+    "summary": "Designed by architect Yang Tingbao, the 1955 Building takes its name from the year it was built. It is often paired with the 1954 Building. Both were important teaching buildings of the Nanjing Institute of Technology.",
     "facts": [
       {
         "label": "Completed",
@@ -805,8 +807,8 @@ const englishBuildings = {
         "body": "The five-storey building follows the irregular site boundaries and leaves room for existing trees. Closely spaced ribs form a regular floor grid. Exposed grey brick and pitched roofs finish the exterior."
       },
       {
-        "title": "Campus Heritage",
-        "body": "Yang Tingbao designed both Wuwu Building and Wusi Building, completed in 1955 and 1954 respectively. Each takes its name from its completion year. Wuwu has five storeys and an angular plan, while Wusi has three storeys. The campus administration records both separately as Nanjing historic buildings, with identifying plaques installed as part of the campus conservation programme."
+        "title": "Historical Context",
+        "body": "The 1955 Building was part of the Nanjing Institute of Technology’s expansion in the 1950s. The institute built and renovated classrooms and laboratories to improve conditions for teaching and research."
       }
     ],
     "sourceTitles": [
@@ -816,8 +818,8 @@ const englishBuildings = {
   },
   "power-building": {
     "name": "Power Building",
-    "intro": "The Power Building stands in the southwest of the campus. Designed by Yang Tingbao and completed in 1957, it supports teaching and research in energy and environmental engineering.",
-    "summary": "The Power Building stands in the southwest of the campus. Designed by Yang Tingbao and completed in 1957, it supports teaching and research in energy and environmental engineering.",
+    "intro": "Designed by architect Yang Tingbao and completed in 1957, the Power Engineering Building stands in the southwest corner of Sipailou Campus. It has about 10,000 m² of floor area and is on Nanjing’s second register of historic buildings.",
+    "summary": "Designed by architect Yang Tingbao and completed in 1957, the Power Engineering Building stands in the southwest corner of Sipailou Campus. It has about 10,000 m² of floor area and is on Nanjing’s second register of historic buildings.",
     "facts": [
       {
         "label": "Completed",
@@ -838,12 +840,16 @@ const englishBuildings = {
     ],
     "sections": [
       {
-        "title": "Site and Design",
-        "body": "Yang Tingbao designed the Power Building, completed in 1957 at the southwest corner of the campus. It has about 10,000 m² of floor area. The irregular site required some existing buildings and trees to be retained. Laboratories needed different room sizes and clear heights to accommodate their equipment."
+        "title": "Architectural Features",
+        "body": "The irregular site required the design to accommodate existing buildings and trees as well as large and small power engineering equipment. Yang Tingbao used a multi-wing plan to bring rooms with different ceiling heights together. The main entrance sits at an inside corner near the centre. The darker area serves as the entrance hall and passage to the laboratories."
       },
       {
         "title": "Wings and Circulation",
-        "body": "A multi-wing plan groups laboratories and rooms of differing heights in one building. The main entrance occupies a re-entrant corner near the centre, leading through a hall and passage to the different sections. The four-storey building uses reinforced concrete, a grey tiled roof, exposed grey brick on the upper walls and a pale finish on parts of the ground floor.\n\nThe history museum describes three design constraints: an irregular site, trees to be retained, and space for equipment installation. The entrance side accommodates the lobby and passage, while the wings house different laboratory programmes. The turns in the exterior correspond to the layout of the wings."
+        "body": "A multi-wing plan groups laboratories and rooms of differing heights in one building. The main entrance occupies a re-entrant corner near the centre, leading through a hall and passage to the different sections. The four-storey building uses reinforced concrete, a grey tiled roof, exposed grey brick on the upper walls and a pale finish on parts of the ground floor."
+      },
+      {
+        "title": "Building History",
+        "body": "In 1957, the Nanjing Institute of Technology completed the Power Engineering Building.\n\nOn 13 March 2008, a fire broke out in the fourth-floor offices and affected more than 1,000 m². There were no casualties.\n\nIn 2018, Nanjing added the building to its second register of historic buildings. A heritage plaque was installed in 2020.\n\nThe building now houses Southeast University’s School of Energy and Environment, which has long used it for teaching and research."
       }
     ],
     "sourceTitles": [
@@ -853,8 +859,8 @@ const englishBuildings = {
   },
   "wu-memorial": {
     "name": "Chien-Shiung Wu Memorial",
-    "intro": "The Chien-Shiung Wu Memorial stands southwest of the Grand Auditorium. It opened in 2002 and presents the physicist’s life and research.",
-    "summary": "The Chien-Shiung Wu Memorial stands southwest of the Grand Auditorium. It opened in 2002 and presents the physicist’s life and research.",
+    "intro": "The Chien-Shiung Wu Memorial is China’s first museum dedicated to a scientist of Chinese descent. It is a national science education centre and a landmark of Southeast University.",
+    "summary": "The Chien-Shiung Wu Memorial is China’s first museum dedicated to a scientist of Chinese descent. It is a national science education centre and a landmark of Southeast University.",
     "facts": [
       {
         "label": "Completed",

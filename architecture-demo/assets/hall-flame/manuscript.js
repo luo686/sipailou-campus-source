@@ -9,6 +9,7 @@ const MANUSCRIPT_ROLES={
   "library": [
     "intro",
     "history",
+    "visit",
     "visit"
   ],
   "meian": [
@@ -28,8 +29,7 @@ const MANUSCRIPT_ROLES={
     "intro",
     "history",
     "history",
-    "observation",
-    "observation"
+    "story"
   ],
   "workshop": [
     "intro",
@@ -91,8 +91,7 @@ const MANUSCRIPT_ROLES={
   "jinling": [
     "intro",
     "history",
-    "observation",
-    "visit"
+    "observation"
   ],
   "alumni-hall": [
     "intro",
@@ -121,7 +120,8 @@ const MANUSCRIPT_ROLES={
   "power-building": [
     "intro",
     "observation",
-    "observation"
+    "observation",
+    "history"
   ],
   "wu-memorial": [
     "intro",
