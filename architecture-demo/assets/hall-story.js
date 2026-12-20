@@ -52,7 +52,7 @@ function hallTourMarkup(building) {
     return [title, opening || body.slice(0,limit).trimEnd() + '…'];
   });
   const scenes = hall ? hallScenes : [[t('overview'),building.summary || building.intro], ...sections];
-  const photo = hall ? 'https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hall/06.jpg' : building.photo;
+  const photo = hall ? '../assets/photos/archives/hall/06.jpg' : building.photo;
   const photoAlt = hall
     ? (isEnglish ? 'The auditorium seen from the plaza' : '从广场望向大礼堂')
     : building.photoCaption || building.name;
