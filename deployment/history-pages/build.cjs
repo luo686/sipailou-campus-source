@@ -8,7 +8,7 @@ if (!process.argv[2] || fs.existsSync(output)) throw new Error('Specify a new ou
 const git = (...args) => cp.execFileSync('git', ['-c', `safe.directory=${repository}`, '-C', repository, ...args], { maxBuffer: 100 * 1024 * 1024 });
 const files = [
   ...git('ls-tree', '-r', '-z', 'HEAD', '--', 'versions').toString('utf8').split('\0').filter(Boolean),
-  ...git('ls-tree', '-r', '-z', 'HEAD:versions/1.2').toString('utf8').split('\0').filter(Boolean),
+  ...git('ls-tree', '-r', '-z', 'HEAD:versions/2.0').toString('utf8').split('\0').filter(Boolean),
 ];
 const targets = new Map();
 for (const entry of files) {

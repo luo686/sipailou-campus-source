@@ -8,7 +8,7 @@ const env = {
   HISTORY_LOGIN_SHA256: createHash('sha256').update(credential).digest('hex'),
   ASSETS: { fetch: async () => { assetCalls++; return new Response('protected fixture'); } },
 };
-for (const pathname of ['/versions', '/versions/', '/versions/1.1/', '/versions/1.1/architecture-demo/index.html', '/versions/1.0/architecture-demo/app.js', '/%76ersions/1.1/', '/versions%2f1.1/', '/%2fversions/1.1/', '/%2576ersions/1.1/', '/foo%2f..%2fversions/1.1/']) {
+for (const pathname of ['/versions', '/versions/', '/versions/1.3/', '/versions/1.3/architecture-demo/app.js', '/versions/2.0/game/index.html', '/versions/1.1/', '/versions/1.1/architecture-demo/index.html', '/versions/1.0/architecture-demo/app.js', '/%76ersions/1.1/', '/versions%2f1.1/', '/%2fversions/1.1/', '/%2576ersions/1.1/', '/foo%2f..%2fversions/1.1/']) {
   for (const authorization of [null, 'Basic malformed!', `Basic ${btoa('wrong:password')}`]) {
     const headers = authorization ? { Authorization: authorization } : {};
     const response = await worker.fetch(new Request(`https://example.com${pathname}`, { headers }), env);

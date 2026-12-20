@@ -1,0 +1,21 @@
+.discovery-module{background:#fff;padding:64px 0 48px}
+.gallery-entry{position:relative;display:block;overflow:hidden;isolation:isolate;min-height:440px;height:clamp(440px,52vw,650px);margin:0 max(22px,calc((100vw - 1320px)/2));color:#302a26;background:#eadac0;text-decoration:none}
+.gallery-entry-scene{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.gallery-entry-scene iframe{display:block;width:100%;height:100%;border:0;pointer-events:none}
+.gallery-entry:after{content:"";position:absolute;inset:55% 0 0;z-index:1;background:linear-gradient(transparent,#f0e3cbe8);pointer-events:none}
+.gallery-entry-copy{position:absolute;inset:auto 32px 30px;z-index:2;display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:end;pointer-events:none}
+.gallery-entry-kicker{grid-column:1/-1;font:10px/1.5 system-ui,sans-serif;letter-spacing:.18em}
+.gallery-entry-title{font:400 clamp(28px,4vw,52px)/1.3 "Songti SC",SimSun,Georgia,serif;letter-spacing:.02em}
+.gallery-entry-action{display:flex;align-items:center;gap:26px;font:13px/1.5 system-ui,sans-serif;padding:10px 0;border-bottom:1px solid #302a2666}
+.gallery-entry-action>span{font-size:24px}
+.gallery-entry:focus-visible{outline:3px solid #73512d;outline-offset:5px}
+.gallery-route{position:fixed;inset:0;z-index:90;background:#eadac0;overflow:hidden}
+.gallery-route iframe{width:100%;height:100%;display:block;border:0}
+@media(max-width:700px){.discovery-module{padding:40px 0 32px}.gallery-entry{height:510px;min-height:0;margin-inline:16px}.gallery-entry-copy{inset:auto 22px 24px;grid-template-columns:1fr;gap:11px}.gallery-entry-title{font-size:32px}.gallery-entry-action{width:max-content;font-size:12px;gap:35px}.gallery-entry:after{inset:52% 0 0}}
+@media(max-width:359px){.gallery-entry{height:460px}.gallery-entry-title{font-size:28px}}
+
+/* Walnut entry */
+.gallery-entry:after{background:linear-gradient(transparent,#291c12c9)}
+.gallery-entry-copy{color:#fff7e9;text-shadow:0 1px 4px #27180f60}
+.gallery-entry-action{border-bottom-color:#fff7e980}
+.gallery-route{background:#eee6d9}

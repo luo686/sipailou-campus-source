@@ -1,0 +1,6 @@
+.hall-article-mount{display:block;min-width:0;background:#f3ebe0;scroll-margin-top:0}
+.hall-article-loading{margin:0;padding:60px 24px;text-align:center;color:#490b1a;font:16px/1.8 system-ui}
+body.hall-article-route{background:#f3ebe0}
+body.hall-article-route>.site-footer{display:none}
+body.hall-article-reading>.site-header,body.hall-article-reading>.bottom-navigation{visibility:hidden;pointer-events:none}
+body.hall-article-route .hall-tour .flame-entry{max-width:calc(100% - 32px)}
