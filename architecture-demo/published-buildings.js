@@ -8,7 +8,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "kicker": "四牌楼 · 建筑图册",
     "tagline": "在穹顶之下，\n读一段校园时光。",
     "intro": "1951年，沈国尧第一次以建筑系新生的身份走进四牌楼。几十年后，他还记得沿中央大道望过去的景象。路的尽头，一座八角形的绿色穹顶高高升起。那时他还不知道，三十多年后，自己要接手设计的，正是从校门走到这座穹顶之间的那片校园。",
-    "photo": "../assets/photos/hall.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/hall.jpg",
     "photoCaption": "大礼堂 · 东南大学四牌楼校区",
     "mapId": "hall",
     "facts": [
@@ -68,39 +68,39 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "summary": "穹顶下，差一点赶不上的五月五日",
     "gallery": [
       {
-        "photo": "../assets/photos/archives/hall/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hall/01.jpg",
         "caption": "大礼堂正立面（2012年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/hall/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hall/02.jpg",
         "caption": "大礼堂与中央大道",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/hall/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hall/03.jpg",
         "caption": "雪后的大礼堂与涌泉",
         "credit": "本本一世，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/hall/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hall/04.jpg",
         "caption": "大礼堂与涌泉",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/hall/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hall/05.jpg",
         "caption": "1931年国民会议在大礼堂召开（历史照片）",
         "credit": "作者不详，公有领域，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/hall/06.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hall/06.jpg",
         "caption": "中央大学旧址—大礼堂（2019年）",
         "credit": "ScareCriterion12，CC BY-SA 4.0，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/hall-trees-full.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/hall-trees-full.webp"
   },
   {
     "id": "library",
@@ -112,7 +112,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "tagline": "",
     "intro": "1982年，沈国尧准备动笔设计礼堂前区。他去请教杨廷宝。谈到新图书馆，老建筑师先给他指出一条看不见的线。以孟芳图书馆的入口为准，新楼朝前伸到哪里，得看老馆的门在哪里。",
     "summary": "新馆的边线，为什么要从老馆门口量起",
-    "photo": "../assets/photos/library.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/library.jpg",
     "photoCaption": "图书馆 · 东南大学四牌楼校区",
     "mapId": "library",
     "facts": [
@@ -165,7 +165,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
         "url": "https://lib.seu.edu.cn/list.php?fid=797"
       }
     ],
-    "cover": "./assets/covers/library-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/library-trees.webp"
   },
   {
     "id": "meian",
@@ -177,7 +177,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "tagline": "",
     "intro": "1931年秋，一部上下两卷的《梅庵琴谱》印行。翻到书名，读者先遇见的是南京一座小屋。沿着编谱人的足迹往回找，故事却要从长江下游的南通讲起。",
     "summary": "一部琴谱，怎样把梅庵带到了南通",
-    "photo": "../assets/photos/meian.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/meian.jpg",
     "photoCaption": "梅庵 · 东南大学四牌楼校区",
     "mapId": "meian",
     "facts": [
@@ -240,27 +240,27 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/meian/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/meian/01.jpg",
         "caption": "梅庵正立面",
         "credit": "Gil-Ggalad，CC BY 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/meian/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/meian/02.jpg",
         "caption": "梅庵与周边环境",
         "credit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/meian/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/meian/03.jpg",
         "caption": "1920年代的梅庵（历史照片）",
         "credit": "作者不详，公有领域，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/meian/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/meian/04.jpg",
         "caption": "中央大学旧址—梅庵（2019年）",
         "credit": "ScareCriterion12，CC BY-SA 4.0，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/meian-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/meian-trees.webp"
   },
   {
     "id": "liuchao",
@@ -271,7 +271,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "04",
     "intro": "1951年新入学的沈国尧，对校园里三样东西格外好奇。生物馆后面养猴子的笼子，航空系的飞机，还有梅庵旁的六朝松。前两样，今天的新生只能去校史资料里找了。第三样，还能当面认一认。",
     "summary": "一棵叫作“松”的柏树",
-    "photo": "../assets/photos/archives/liuchao/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/liuchao/01.jpg",
     "photoCaption": "六朝松主干与支撑架（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "liuchao",
@@ -331,36 +331,36 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/liuchao/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/liuchao/01.jpg",
         "caption": "六朝松主干与支撑架（2013年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75
       },
       {
-        "photo": "../assets/photos/archives/liuchao/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/liuchao/02.jpg",
         "caption": "六朝松虬曲的枝干",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75
       },
       {
-        "photo": "../assets/photos/archives/liuchao/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/liuchao/03.jpg",
         "caption": "从校园西北角看六朝松",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/liuchao/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/liuchao/04.jpg",
         "caption": "六朝松全景",
         "credit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.6646
       },
       {
-        "photo": "../assets/photos/archives/liuchao/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/liuchao/05.jpg",
         "caption": "1923年的六朝松（历史照片）",
         "credit": "作者不详，公有领域，Wikimedia Commons",
         "portraitRatio": 0.60111
       }
     ],
-    "cover": "./assets/covers/liuchao-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/liuchao-trees.webp"
   },
   {
     "id": "nangao",
@@ -373,7 +373,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "05",
     "intro": "在两江师范学堂的老照片里找南高院，有个简单的办法。沿着屋脊从一端往另一端数，先是两层，到了中央升成三层，再往上还有第四层钟楼。越过钟楼，屋顶又一级一级落回去。把这张照片拿到今天的楼前，最醒目的那个标记却找不到了。",
     "summary": "老照片里，屋顶上多出一座钟楼",
-    "photo": "../assets/photos/archives/nangao/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/nangao/01.jpg",
     "photoCaption": "南高院主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "nangao",
@@ -433,33 +433,33 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/nangao/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/nangao/01.jpg",
         "caption": "南高院正立面",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/nangao/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/nangao/02.jpg",
         "caption": "坡屋顶与窗列",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/nangao/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/nangao/03.jpg",
         "caption": "中央入口",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/nangao/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/nangao/04.jpg",
         "caption": "一字房历史影像",
         "credit": "作者不详，公有领域，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/nangao/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/nangao/05.jpg",
         "caption": "南高院前场",
         "credit": "南京市住房保障和房产局"
       }
     ],
-    "cover": "./assets/covers/nangao-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/nangao-trees.webp"
   },
   {
     "id": "workshop",
@@ -473,7 +473,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "06",
     "intro": "到校史馆，第一件展品可以在馆外找。沿墙走到西南角，留意一块刻着“立础”字样的石碑。上面的时间换算成公历，是1918年10月。再绕到西门，抬头读门楣上的五个字，就知道当初这块地上要盖什么了。",
     "summary": "一块碑，给工场记下了开工的月份",
-    "photo": "../assets/photos/archives/workshop/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/workshop/01.jpg",
     "photoCaption": "工艺实习场主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "workshop",
@@ -525,35 +525,35 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/workshop/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/workshop/01.jpg",
         "caption": "工场长墙",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/workshop/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/workshop/02.jpg",
         "caption": "侧墙门窗",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/workshop/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/workshop/03.jpg",
         "caption": "西南角立础碑",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/workshop/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/workshop/04.jpg",
         "caption": "外墙转角",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/workshop/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/workshop/05.jpg",
         "caption": "工艺实习场全景",
         "credit": "ScareCriterion12，CC BY-SA 4.0，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/workshop-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/workshop-trees.webp"
   },
   {
     "id": "dongnan",
@@ -566,7 +566,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "07",
     "intro": "从外面看东南院，先映入眼帘的是三层楼高的一排窗。顺着外墙走到拐角，另一面也排着窗。等走进楼里，才发现它还有一圈朝内的立面。整座楼把最中间的一块地方留给了天空。",
     "summary": "走进这座方楼，天光从中间落下来",
-    "photo": "../assets/photos/archives/dongnan/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/dongnan/01.jpg",
     "photoCaption": "东南院主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-dongnan",
@@ -614,24 +614,24 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/dongnan/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/dongnan/01.jpg",
         "caption": "东南院主立面（2013年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/dongnan/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/dongnan/02.jpg",
         "caption": "东南院庭院与连廊",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/dongnan/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/dongnan/03.jpg",
         "caption": "东南院沿街立面",
         "credit": "美篇作者“缘来缘去”，仅作研究参考",
         "portraitRatio": 0.61983
       }
     ],
-    "cover": "./assets/covers/dongnan-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/dongnan-trees.webp"
   },
   {
     "id": "mengfang-library",
@@ -644,7 +644,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "08",
     "intro": "孟芳图书馆正门上方，张謇题写的“图书馆”三个金字很容易找到。要弄清“孟芳”二字从何而来，得把视线移到入口左侧，去读那里的碑记。",
     "summary": "门上写着图书馆，孟芳是谁",
-    "photo": "../assets/photos/archives/mengfang-library/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/mengfang-library/01.jpg",
     "photoCaption": "孟芳图书馆正立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "mengfang-library",
@@ -700,39 +700,39 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/mengfang-library/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/mengfang-library/01.jpg",
         "caption": "正立面",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/mengfang-library/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/mengfang-library/02.jpg",
         "caption": "中央柱廊",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/mengfang-library/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/mengfang-library/03.jpg",
         "caption": "入口山花与门额",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/mengfang-library/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/mengfang-library/04.jpg",
         "caption": "馆旁纪念碑",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/mengfang-library/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/mengfang-library/05.jpg",
         "caption": "入口近景",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/mengfang-library/06.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/mengfang-library/06.jpg",
         "caption": "前场与馆舍全景",
         "credit": "ScareCriterion12，CC BY-SA 4.0，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/mengfang-library-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/mengfang-library-trees.webp"
   },
   {
     "id": "gymnasium",
@@ -745,7 +745,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "09",
     "intro": "1924年4月20日，印度诗人泰戈尔到国立东南大学演讲，徐志摩担任翻译。要是把今天的校园地图递给那天的听众，最容易指错路的地方大概就是大礼堂。它还要再过六年才动工。那天，听众挤满了体育馆。",
     "summary": "泰戈尔来演讲，听众为什么往球场走",
-    "photo": "../assets/photos/archives/gymnasium/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/01.jpg",
     "photoCaption": "体育馆主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-gym",
@@ -805,49 +805,49 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/gymnasium/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/01.jpg",
         "caption": "林荫下的体育馆",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/gymnasium/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/02.jpg",
         "caption": "体育馆门廊与台阶",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/gymnasium/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/03.jpg",
         "caption": "体育馆斜侧面",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/gymnasium/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/04.jpg",
         "caption": "体育馆侧前方",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/gymnasium/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/05.jpg",
         "caption": "体育馆窗列",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/gymnasium/06.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/06.jpg",
         "caption": "体育馆转角",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/gymnasium/07.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/07.jpg",
         "caption": "体育馆正面及室外楼梯",
         "credit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/gymnasium/08.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/gymnasium/08.jpg",
         "caption": "体育馆与道路",
         "credit": "ScareCriterion12，CC BY-SA 4.0，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/gymnasium-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/gymnasium-trees.webp"
   },
   {
     "id": "zhongshan",
@@ -860,7 +860,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "10",
     "intro": "把中山院最早的一张课表摆在今天的大学生面前，年级很可能对不上。1922年，这里落成了一座三层校舍，共十八间教室，最先来上课的是附属中学的学生。他们管这里叫二院。",
     "summary": "十八间教室，先后坐过哪些学生",
-    "photo": "../assets/photos/archives/zhongshan/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongshan/01.jpg",
     "photoCaption": "中山院（2013年）",
     "photoCredit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-zhongshan",
@@ -912,18 +912,18 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/zhongshan/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongshan/01.jpg",
         "caption": "中山院（2013年）",
         "credit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/zhongshan/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongshan/03.jpg",
         "caption": "中山院教学楼立面",
         "credit": "美篇作者“缘来缘去”，仅作研究参考",
         "portraitRatio": 0.69767
       }
     ],
-    "cover": "./assets/covers/zhongshan-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/zhongshan-trees.webp"
   },
   {
     "id": "jianxiong",
@@ -934,7 +934,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "11",
     "intro": "早年的四牌楼有两座念出名字就能猜出平面形状的楼。长长的一排叫一字房。四面相接、中央围出院子的叫口字房。如今要找后者的地址，得去看门前写着“健雄院”的那座楼。",
     "summary": "一场火以后，校园里少了一个“口”字",
-    "photo": "../assets/photos/archives/jianxiong/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jianxiong/01.jpg",
     "photoCaption": "健雄院主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "jianxiong",
@@ -994,39 +994,39 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/jianxiong/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jianxiong/01.jpg",
         "caption": "健雄院正立面",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/jianxiong/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jianxiong/02.jpg",
         "caption": "入口柱廊",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/jianxiong/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jianxiong/03.jpg",
         "caption": "柱头与檐部",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/jianxiong/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jianxiong/04.jpg",
         "caption": "馆内空间",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/jianxiong/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jianxiong/05.jpg",
         "caption": "正面全景",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/jianxiong/06.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jianxiong/06.jpg",
         "caption": "1930 年代科学馆历史影像",
         "credit": "作者不详，公有领域，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/jianxiong-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/jianxiong-trees.webp"
   },
   {
     "id": "zhongda",
@@ -1037,7 +1037,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "12",
     "intro": "在中大院门前，试着找出两组来自不同时代的形象。第一组在入口装饰里，是一只史前恐龙。进门后再找第二组，浮雕上是童寯、杨廷宝和刘敦桢。要弄懂它们为什么在同一座楼里相遇，得先从楼后的一只猴笼说起。",
     "summary": "建筑学院门口，为什么有一只恐龙",
-    "photo": "../assets/photos/archives/zhongda/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongda/01.jpg",
     "photoCaption": "中大院主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-zhongda",
@@ -1089,45 +1089,45 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/zhongda/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongda/01.jpg",
         "caption": "中大院主立面（2013年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/zhongda/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongda/02.jpg",
         "caption": "中大院门廊",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/zhongda/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongda/03.jpg",
         "caption": "中大院侧立面",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/zhongda/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongda/04.jpg",
         "caption": "中大院细部",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/zhongda/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongda/05.jpg",
         "caption": "中大院全景",
         "credit": "本本一世，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/zhongda/06.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongda/06.jpg",
         "caption": "中大院门廊立面",
         "credit": "本本一世，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/zhongda/07.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/zhongda/07.jpg",
         "caption": "东南大学中大院（2018年）",
         "credit": "ScareCriterion12，CC BY-SA 4.0，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/zhongda-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/zhongda-trees.webp"
   },
   {
     "id": "qiangong",
@@ -1138,7 +1138,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "13",
     "intro": "2021年春天，前工院的一间教室忽然出了名。几扇窗刚好把树冠截成几幅满是樱花的画，学生带着相机来，也有人索性坐下写生。城市规划系的陈晓东和这几株树相识已有二十多年。他提醒来访的记者，花谢以后，光看树影也值得。",
     "summary": "樱花教室的窗内，课桌换过几次排法",
-    "photo": "../assets/photos/archives/qiangong/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/qiangong/01.jpg",
     "photoCaption": "前工院主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "qiangong",
@@ -1190,28 +1190,28 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/qiangong/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/qiangong/01.jpg",
         "caption": "前工院主立面（2013年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/qiangong/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/qiangong/02.jpg",
         "caption": "前工院沿街立面",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/qiangong/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/qiangong/03.jpg",
         "caption": "前工院入口",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/qiangong/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/qiangong/04.jpg",
         "caption": "前工院庭院",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/qiangong-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/qiangong-trees.webp"
   },
   {
     "id": "south-gate",
@@ -1224,7 +1224,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "14",
     "intro": "1949年8月8日，四牌楼南门换校名。门上原有六个字，刻进石面，笔画里填着金色。新校名也是六个字。于是，六块写有新字的木牌逐一安上去，正好把旧字盖住。",
     "summary": "六块木牌，恰好盖住六个字",
-    "photo": "../assets/photos/archives/south-gate/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/south-gate/01.jpg",
     "photoCaption": "南大门与中央大道（2013年）",
     "photoCredit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "gate",
@@ -1280,28 +1280,28 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/south-gate/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/south-gate/01.jpg",
         "caption": "南大门与中央大道（2013年）",
         "credit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/south-gate/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/south-gate/02.jpg",
         "caption": "南大门夜景",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/south-gate/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/south-gate/03.jpg",
         "caption": "南大门门额",
         "credit": "徐然宽，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/south-gate/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/south-gate/04.jpg",
         "caption": "原中央大学正门",
         "credit": "董辰兴，CC BY-SA 4.0，Wikimedia Commons"
       }
     ],
-    "cover": "./assets/covers/south-gate-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/south-gate-trees.webp"
   },
   {
     "id": "jinling",
@@ -1312,7 +1312,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "15",
     "intro": "1924年，中华全国体育协进会在南京成立。要找当年的会址，顺着“体育”二字去找体育馆，会扑个空。与会者走进的是一间化学教室。更麻烦的是，这间教室早已从校园地图上消失了。",
     "summary": "把两张地图叠在一起，寻找消失的化学教室",
-    "photo": "../assets/photos/archives/jinling/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jinling/01.jpg",
     "photoCaption": "金陵院主立面",
     "photoCredit": "东南大学四牌楼校区管委会",
     "mapId": "building-jinling",
@@ -1368,19 +1368,19 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/jinling/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jinling/01.jpg",
         "caption": "金陵院主立面",
         "credit": "东南大学四牌楼校区管委会",
         "portraitRatio": 0.86544
       },
       {
-        "photo": "../assets/photos/archives/jinling/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/jinling/03.jpg",
         "caption": "金陵院沿街立面",
         "credit": "美篇作者“缘来缘去”，仅作研究参考",
         "portraitRatio": 0.51493
       }
     ],
-    "cover": "./assets/covers/jinling-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/jinling-trees.webp"
   },
   {
     "id": "alumni-hall",
@@ -1393,7 +1393,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "16",
     "intro": "有位校友回忆四牌楼，写到新图书馆西南侧的校友会堂时，接连数出了水池、喷泉、假山，还有房前种的花木。若依着这份清单画一张认路图，来人或许先找到了院子，才想起来该抬头看看楼。",
     "summary": "校友回校，先认水池还是认屋顶",
-    "photo": "../assets/photos/archives/alumni-hall/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/alumni-hall/01.jpg",
     "photoCaption": "校友会堂外观",
     "photoCredit": "南京市住房保障和房产局",
     "mapId": "building-alumni",
@@ -1453,17 +1453,17 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/alumni-hall/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/alumni-hall/01.jpg",
         "caption": "校友会堂外观",
         "credit": "南京市住房保障和房产局"
       },
       {
-        "photo": "../assets/photos/archives/alumni-hall/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/alumni-hall/02.jpg",
         "caption": "校友会堂文保挂牌",
         "credit": "南京市住房保障和房产局"
       }
     ],
-    "cover": "./assets/covers/alumni-hall-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/alumni-hall-trees.webp"
   },
   {
     "id": "wusi",
@@ -1474,7 +1474,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "17",
     "intro": "第一次听到五四楼，很容易把日历翻到1919年5月4日。到了楼前，往隔壁的五五楼一看，又觉得这两个名字似乎该连起来念。校史馆给出的答案藏在施工年份里。1954年盖好的叫五四楼，第二年盖好的那座，顺着叫了下去。",
     "summary": "五四楼的“五四”，该往哪一年找",
-    "photo": "../assets/photos/archives/wusi/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wusi/01.jpg",
     "photoCaption": "五四楼主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-wusi",
@@ -1530,44 +1530,44 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/wusi/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wusi/01.jpg",
         "caption": "五四楼主立面（2013年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/wusi/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wusi/02.jpg",
         "caption": "五四楼沿街立面",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/wusi/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wusi/03.jpg",
         "caption": "五四楼入口",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/wusi/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wusi/04.jpg",
         "caption": "五四楼庭院",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/wusi/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wusi/05.jpg",
         "caption": "五四楼文保档案照片",
         "credit": "南京市住房保障和房产局"
       },
       {
-        "photo": "../assets/photos/archives/wusi/06.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wusi/06.jpg",
         "caption": "五四楼立面细部",
         "credit": "南京市住房保障和房产局"
       },
       {
-        "photo": "../assets/photos/archives/wusi/07.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wusi/07.jpg",
         "caption": "五四楼周边环境",
         "credit": "南京市住房保障和房产局"
       }
     ],
-    "cover": "./assets/covers/wusi-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/wusi-trees.webp"
   },
   {
     "id": "hehai",
@@ -1578,7 +1578,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "18",
     "intro": "把“河海院”三个字输入地图，最好先看清目的地。河海大学和东南大学四牌楼校区的河海院，如今各有自己的地址。可要顺着名字去找两所学校的交会处，得先回到1915年的南京。",
     "summary": "河海大学的名字，为什么留在四牌楼",
-    "photo": "../assets/photos/archives/hehai/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hehai/01.jpg",
     "photoCaption": "河海院主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-hehai",
@@ -1646,32 +1646,32 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/hehai/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hehai/01.jpg",
         "caption": "河海院主立面（2013年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/hehai/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hehai/02.jpg",
         "caption": "河海院侧立面",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/hehai/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hehai/03.jpg",
         "caption": "河海院文保档案照片",
         "credit": "南京市住房保障和房产局"
       },
       {
-        "photo": "../assets/photos/archives/hehai/04.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hehai/04.jpg",
         "caption": "河海院入口",
         "credit": "南京市住房保障和房产局"
       },
       {
-        "photo": "../assets/photos/archives/hehai/05.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/hehai/05.jpg",
         "caption": "河海院清水砖墙细部",
         "credit": "南京市住房保障和房产局"
       }
     ],
-    "cover": "./assets/covers/hehai-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/hehai-trees.webp"
   },
   {
     "id": "wuwu",
@@ -1682,7 +1682,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "19",
     "intro": "从五四楼走到五五楼，两座楼的建成年份只差一年，建筑面积却从4461平方米增到了8696平方米。楼也长高了两层。20世纪50年代的南京工学院要把教室盖得又多又快，杨廷宝得在图纸上反复算一笔账。楼层越多，有什么地方哪怕每平方米只省一点，合起来也很可观？",
     "summary": "五层楼的用料，怎样从一块楼板里省下来",
-    "photo": "../assets/photos/archives/wuwu/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wuwu/01.jpg",
     "photoCaption": "五五楼沿街立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-wuwu",
@@ -1738,24 +1738,24 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/wuwu/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wuwu/01.jpg",
         "caption": "五五楼沿街立面（2013年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/wuwu/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wuwu/02.jpg",
         "caption": "五五楼折角与入口",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/wuwu/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wuwu/03.jpg",
         "caption": "五五楼历史照片",
         "credit": "东南大学校史馆"
       }
     ],
-    "cover": "./assets/covers/wuwu-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/wuwu-trees.webp"
   },
   {
     "id": "power-building",
@@ -1766,7 +1766,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "20",
     "intro": "沿着动力楼的外墙找正门，目光很容易先落在几段伸出来的楼身上。真正的主入口却向里退，藏在几段楼身交接的内角。建筑师把楼里最难得到阳光的一处，留给了每天经过人数最多的门厅。",
     "summary": "为什么把正门开在最暗的角落",
-    "photo": "../assets/photos/archives/power-building/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/power-building/01.jpg",
     "photoCaption": "动力楼主立面（2013年）",
     "photoCredit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-power",
@@ -1826,23 +1826,23 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/power-building/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/power-building/01.jpg",
         "caption": "动力楼主立面（2013年）",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/power-building/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/power-building/02.jpg",
         "caption": "动力楼入口与体块",
         "credit": "猫猫的日记本，CC BY-SA 3.0，Wikimedia Commons",
         "portraitRatio": 0.75012
       },
       {
-        "photo": "../assets/photos/archives/power-building/03.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/power-building/03.jpg",
         "caption": "动力楼历史照片",
         "credit": "东南大学校史馆"
       }
     ],
-    "cover": "./assets/covers/power-building-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/power-building-trees.webp"
   },
   {
     "id": "wu-memorial",
@@ -1853,7 +1853,7 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     "number": "21",
     "intro": "进吴健雄纪念馆之前，先做一个小实验。抬起右手，镜子里的人抬起左手。现在把镜框想成一扇窗。假如窗后真有一个人用左手重复你的动作，单凭这件事，你能看出哪边是真人，哪边是镜像吗？1956年冬天，吴健雄和合作者把一个相似的问题交给了一群钴原子核。结果，物理学家真的找到了分辨两边的办法。",
     "summary": "如果把实验放进镜子里",
-    "photo": "../assets/photos/archives/wu-memorial/01.jpg",
+    "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wu-memorial/01.jpg",
     "photoCaption": "吴健雄纪念馆外观（2013年）",
     "photoCredit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons",
     "mapId": "building-history",
@@ -1917,16 +1917,16 @@ window.CAMPUS_PUBLISHED_BUILDINGS = [
     ],
     "gallery": [
       {
-        "photo": "../assets/photos/archives/wu-memorial/01.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wu-memorial/01.jpg",
         "caption": "吴健雄纪念馆外观（2013年）",
         "credit": "_初音没有来_，CC BY-SA 3.0，Wikimedia Commons"
       },
       {
-        "photo": "../assets/photos/archives/wu-memorial/02.jpg",
+        "photo": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/assets/photos/archives/wu-memorial/02.jpg",
         "caption": "吴健雄纪念馆入口",
         "credit": "东南大学校史馆"
       }
     ],
-    "cover": "./assets/covers/wu-memorial-trees.webp"
+    "cover": "https://sipailou-campus-d7fgomb6802983f0-1525512341.tcloudbaseapp.com/campus-v2/architecture-demo/assets/covers/wu-memorial-trees.webp"
   }
 ];
