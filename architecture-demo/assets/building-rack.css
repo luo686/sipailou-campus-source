@@ -10,13 +10,14 @@
   font-display: swap;
 }
 body:has(.building-rack) {
-  display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
-  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  height: 100svh;
   overflow: hidden;
   overscroll-behavior: none;
   background: #fff;
 }
+body:has(.building-rack) > #app { flex:1 1 0; min-height:0; }
 body:has(.building-rack) > .site-footer { display: none; }
 .building-rack, .rack-scene { height: 100%; }
 .building-rack [hidden] { display: none !important; }

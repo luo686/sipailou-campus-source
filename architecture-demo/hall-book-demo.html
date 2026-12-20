@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>大礼堂 · 翻开一座建筑</title>
+<link rel="stylesheet" href="assets/hall-book-demo.css?v=3">
+<script defer src="alumni-records/vendor/three.min.js"></script>
+<script defer src="published-buildings.js"></script>
+<script defer src="assets/hall-paper-model.js?v=3"></script>
+<script defer src="assets/hall-book-demo.js?v=6"></script>
+</head>
+<body>
+<div class="book-stage"><canvas id="book-scene" tabindex="0" role="button" aria-label="点击书页继续阅读大礼堂的故事"></canvas><div class="macro-blur" aria-hidden="true"></div></div>
+<header class="book-header"><a href="index.html#buildings" class="book-brand">四牌楼<span>建筑图册 · 01</span></a><button id="skip" type="button">跳过导览 ↗</button><button id="restart" type="button" hidden>重看翻书 ↻</button></header>
+<p id="book-live" class="sr-only" aria-live="polite"></p>
+<section class="hero-caption" hidden><p class="eyebrow">SOUTHEAST UNIVERSITY · SIPAILOU</p><h1>大礼堂</h1><p class="hero-intro"></p><a href="#introduction">向下阅读建筑故事 ↓</a></section>
+<footer class="book-controls"><button id="previous" type="button" aria-label="上一页">←</button><div><span id="page-count">01 / 05</span><p id="book-hint">轻触书页，翻开下一页</p></div><button id="next" type="button">下一页 →</button></footer>
+<section id="model-tour" class="model-tour" aria-label="滚动浏览大礼堂纸艺模型" hidden><div class="tour-note"><span id="tour-step">01 / 04</span><h2 id="tour-title">门廊与柱列</h2><p id="tour-hint">向下滚动，从不同角度走近大礼堂</p></div></section>
+<main id="introduction" class="book-introduction" hidden></main>
+<div id="book-error" hidden><h1>大礼堂</h1><p>当前浏览器无法显示立体书，仍可直接阅读建筑介绍。</p><button id="error-read" type="button">阅读介绍</button></div>
+</body>
+</html>

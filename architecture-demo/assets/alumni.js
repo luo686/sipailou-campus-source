@@ -39,6 +39,7 @@ function renderAlumniProfile(person) {
   document.title = person.name + ' · ' + t('site');
   app.innerHTML = `
     <div class="breadcrumbs wrap"><a href="#home">${esc(t('home'))}</a><span>/</span><a href="#alumni">${title}</a><span>/</span><span>${esc(person.name)}</span></div>
+    ${person.id==='4'&&!isEnglish?'<div class="wrap"><a class="inline-link" style="display:inline-flex;padding:14px 0" href="wu-story.html#wu">← 返回吴健雄纪念馆</a></div>':''}
     <section class="building-hero tall-cover alumni-hero" style="--ink:${alumniColor(person)}" aria-labelledby="alumni-profile-name">
       <div class="building-hero-copy wrap"><p class="overline">${esc(alumniField(person))}</p><h1 id="alumni-profile-name">${esc(person.name)}</h1></div>
       <div class="alumni-hero-book">${alumniBook(person)}</div>
@@ -74,6 +75,6 @@ function renderAlumni() {
   const frame = document.createElement('iframe');
   frame.className = 'alumni-records-frame';
   frame.title = title;
-  frame.src = 'alumni-records/index.html?v=1.3&guide&lang=' + (isEnglish ? 'en' : 'zh-CN');
+  frame.src = 'alumni-records/index.html?v=1.8&guide&lang=' + (isEnglish ? 'en' : 'zh-CN');
   app.replaceChildren(frame);
 }

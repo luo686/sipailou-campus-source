@@ -28,13 +28,7 @@ for (const [id, zh, en] of [
   ['open','抽出唱片','Pull out the record'], ['timeline','选择领域','Choose a field'],
   ['tracks','校友名单','Alumni list'], ['profile-close','关闭人物介绍','Close profile'],
 ]) $(id).setAttribute('aria-label',ui(zh,en));
-const palettes = [
-  ['#6045a2','#f0e8ff','#b49af0'], ['#284582','#e7efff','#92b7ff'],
-  ['#135b69','#e1f5f3','#79d1cf'], ['#ae4366','#fbe7ee','#f5a5bd'],
-  ['#875518','#fff2ce','#f4c159'], ['#23634e','#e2f4e8','#93d5ac'],
-  ['#a24330','#ffede3','#f7a17e'], ['#65429a','#f2eaff','#c2a5ef'],
-  ['#225895','#e5f2ff','#8dc5f4'],
-];
+const palettes = recordDesigns.map(design => [design.ink, design.bg, design.accent]);
 const albums = alumniFields.map((titles, id) => ({
   id, title: titles[english ? 1 : 0], short: shortNames[id],
   people: alumniPeople.filter(person => person.group === id),
@@ -67,7 +61,11 @@ function showFallback() {
       const entries = document.createElement('ul');
       for (const person of album.people) {
         const entry = document.createElement('li');
-        entry.append(archiveLink(person, person.name));
+        const disclosure = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = person.name;
+        disclosure.append(summary, profileBody(person));
+        entry.append(disclosure);
         entries.append(entry);
       }
       list.append(heading,entries);
@@ -77,12 +75,45 @@ function showFallback() {
   list.hidden = false;
 }
 
-function archiveLink(person, label = ui('查看完整档案','View full profile')) {
-  const link = document.createElement('a');
-  link.href = '../index.html?lang=' + (english ? 'en' : 'zh-CN') + '#alumni/' + encodeURIComponent(person.id);
-  link.target = '_parent';
-  link.textContent = label;
-  return link;
+function profileBody(person) {
+  const body = document.createDocumentFragment();
+  if (person.photo) {
+    const portrait = new Image();
+    portrait.alt = person.name;
+    portrait.src = '../assets/alumni-portraits/' + person.id + '.webp';
+    portrait.addEventListener('error', () => portrait.remove(), { once:true });
+    body.append(portrait);
+  }
+  for (const text of person.bio) {
+    const paragraph = document.createElement('p');
+    paragraph.lang = 'zh-CN';
+    paragraph.textContent = text;
+    body.append(paragraph);
+  }
+  const relation = document.createElement('h3');
+  relation.textContent = ui('与东南大学的关系','University connection');
+  const affiliation = document.createElement('p');
+  affiliation.lang = 'zh-CN';
+  affiliation.textContent = person.affiliation;
+  body.append(relation, affiliation);
+  if (person.source || person.photo) {
+    const sources = document.createElement('p');
+    sources.className = 'profile-sources';
+    for (const [url, label] of [
+      [person.source, ui('人物资料来源','Biography source')],
+      [person.photo, ui('肖像来源','Portrait source')],
+    ]) {
+      if (!url) continue;
+      const link = document.createElement('a');
+      link.href = url;
+      link.textContent = label + ' ↗';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      sources.append(link);
+    }
+    body.append(sources);
+  }
+  return body;
 }
 
 try {
@@ -94,8 +125,19 @@ if (renderer) initializeShelf();
 
 function initializeShelf() {
 renderer.setPixelRatio(Math.min(devicePixelRatio, innerWidth <= 600 ? 1.5 : 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = T.PCFSoftShadowMap;
 const scene = new T.Scene();
 const camera = new T.PerspectiveCamera(35, 1, 1, 20000);
+scene.add(new T.HemisphereLight(0xf4f8ff, 0xa39480, 2.2));
+const keyLight = new T.DirectionalLight(0xfff2df, 2.8);
+keyLight.castShadow = true;
+keyLight.shadow.mapSize.set(innerWidth <= 600 ? 1024 : 2048, innerWidth <= 600 ? 1024 : 2048);
+keyLight.shadow.bias = -.00012;
+keyLight.shadow.normalBias = .35;
+scene.add(keyLight, keyLight.target);
+const fillLight = new T.DirectionalLight(0xdcecff, .8);
+scene.add(fillLight, fillLight.target);
 
 function texture(width, height, paint) {
   const image = document.createElement('canvas');
@@ -116,7 +158,7 @@ let spin = false;
 let spinAngle = 0;
 let lastTime = 0;
 let lastFocus;
-let shelfY, trayRadius;
+let trayRadius;
 const materials = new Map();
 const rack = new T.Group();
 scene.add(rack);
@@ -140,122 +182,63 @@ const rimMap = texture(1024,48, ctx => {
   for (let x=0;x<1024;x+=5) { ctx.fillRect(x,14,3,6); ctx.fillRect(x+2,29,3,6); }
 });
 const tray = new T.Mesh(unitCylinder, [
-  new T.MeshBasicMaterial({map:rimMap}), new T.MeshBasicMaterial({map:brushed}), new T.MeshBasicMaterial({color:0xc4a67d}),
+  new T.MeshStandardMaterial({map:rimMap, metalness:.45, roughness:.42}),
+  new T.MeshStandardMaterial({map:brushed, metalness:.5, roughness:.48}),
+  new T.MeshStandardMaterial({color:0xc4a67d, metalness:.25, roughness:.65}),
 ]);
+tray.receiveShadow = true;
 surface.add(tray);
 surface.rotation.x = .16;
-
-function paintCoverArt(ctx, id, color, paper, accent) {
-  ctx.save();
-  ctx.translate(32, 142);
-  ctx.beginPath();
-  ctx.rect(0, 0, 448, 328);
-  ctx.clip();
-  ctx.fillStyle = color;
-  ctx.fillRect(0, 0, 448, 328);
-
-  if (id % 3 === 2) {
-    // Offset the crests to make the waves look like a layered print.
-    const inks = [accent, paper, accent, paper, color];
-    inks.forEach((ink, layer) => {
-      const crest = 80 + layer * 55;
-      const shift = id * 11 - layer * 20;
-      ctx.fillStyle = ink;
-      ctx.beginPath();
-      ctx.moveTo(-100, crest);
-      ctx.bezierCurveTo(86 + shift, crest + 120, 152 + shift, crest - 136, 283 + shift, crest - 29);
-      ctx.bezierCurveTo(373 + shift, crest + 46, 460, crest - 37, 520, crest - 45);
-      ctx.lineTo(520, 360);
-      ctx.lineTo(-100, 360);
-      ctx.fill();
-    });
-  } else if (id % 3 === 0) {
-    ctx.translate(224, 164);
-    ctx.rotate(id % 2 ? -.42 : .42);
-    const inks = [paper, accent, color];
-    for (let band = 0; band < 7; band++) {
-      ctx.strokeStyle = inks[band % inks.length];
-      ctx.lineWidth = 12;
-      ctx.beginPath();
-      ctx.ellipse(0, 0, 54 + band * 26, 31 + band * 16, 0, 0, Math.PI * 2);
-      ctx.stroke();
-    }
-    ctx.fillStyle = accent;
-    ctx.beginPath();
-    ctx.arc(0, 0, 27, 0, Math.PI * 2);
-    ctx.fill();
-  } else {
-    for (let column = 0; column < 6; column++) {
-      const x = 42 + column * 73;
-      const top = 42 + (column * 43 + id * 23) % 109;
-      ctx.fillStyle = column % 2 ? accent : paper;
-      ctx.beginPath();
-      ctx.roundRect(x - 25, top, 50, 290, [25, 25, 0, 0]);
-      ctx.fill();
-    }
-  }
-  ctx.restore();
-}
 
 function coverMaterials(index) {
   const key = label(index);
   if (materials.has(key)) return materials.get(key);
-  const [color, paper, accent] = palette(index);
+  const [color, paper] = palette(index);
   const album = albumAt(index);
-  const textColor = '#f6f4ec';
-  const face = texture(512,512, ctx => {
-    ctx.fillStyle = paper;
-    ctx.fillRect(0, 0, 512, 512);
-    paintCoverArt(ctx, album.id, color, paper, accent);
-    ctx.fillStyle = color;
-    ctx.font = '20px "Microsoft YaHei", sans-serif';
-    ctx.fillText(ui('东南大学校友录', 'Southeast University'), 32, 55);
-    ctx.font = 'bold 44px "Microsoft YaHei", sans-serif';
-    ctx.fillText(album.title, 32, 110, 448);
-    ctx.font = '17px Consolas';
-    ctx.fillText(key, 32, 497);
+  const design = recordDesigns[album.id];
+  const textColor = design.ink;
+  const face = texture(1024,1024, ctx => {
+    ctx.scale(2,2);
+    paintRecordCover(ctx, album.id, key);
   });
-  const edge = texture(64,512, ctx => {
-    ctx.fillStyle=color; ctx.fillRect(0,0,64,512);
-    ctx.fillStyle='#ffffff33'; ctx.fillRect(0,0,2,512);
-    ctx.fillStyle='#171a193b'; ctx.fillRect(60,0,4,512);
-    ctx.translate(24,34); ctx.rotate(Math.PI/2);
-    ctx.fillStyle=textColor; ctx.font='bold 30px "Microsoft YaHei", sans-serif'; ctx.fillText(album.short,0,0);
-    const titleWidth = ctx.measureText(album.short).width;
-    ctx.font='19px Consolas'; ctx.fillText('SEU–'+key,titleWidth+24,0);
-    ctx.resetTransform(); ctx.beginPath(); ctx.arc(32,482,7,0,Math.PI*2); ctx.fill();
-    ctx.fillStyle=color; ctx.beginPath(); ctx.arc(32,482,2,0,Math.PI*2); ctx.fill();
+  const edge = texture(128,1024, ctx => {
+    ctx.scale(2,2);
+    paintRecordSpine(ctx, album.id, key);
   });
   const back = texture(256,256, ctx => {
-    ctx.fillStyle=color; ctx.fillRect(0,0,256,256); ctx.fillStyle=textColor;
+    ctx.fillStyle=paper; ctx.fillRect(0,0,256,256); ctx.fillStyle=textColor;
     ctx.font='bold 18px "Microsoft YaHei", sans-serif'; ctx.fillText(album.title,18,36,220);
     ctx.font='13px "Microsoft YaHei", sans-serif';
     album.people.slice(0,6).forEach((person,i) => ctx.fillText(String(i+1).padStart(2,'0')+'  '+person.name,18,69+i*19,220));
-    ctx.fillRect(168,211,70,24); ctx.fillStyle=color;
+    ctx.fillRect(168,211,70,24); ctx.fillStyle=paper;
     for (let i=0;i<25;i++) ctx.fillRect(171+i*2.5,214,i%3?1:2,18);
   });
-  const flat = map => new T.MeshBasicMaterial({map});
-  const faces = {front:flat(face), spine:flat(edge), back:flat(back), paper:new T.MeshBasicMaterial({color}), inside:new T.MeshBasicMaterial({color:0x262625})};
+  const print = map => new T.MeshStandardMaterial({map, roughness:.86, metalness:0});
+  const faces = {front:print(face), spine:print(edge), back:print(back), paper:new T.MeshStandardMaterial({color:paper, roughness:.92}), inside:new T.MeshStandardMaterial({color:0x262625, roughness:1})};
   materials.set(key,faces);
   return faces;
 }
 
 const plane = new T.PlaneGeometry(1,1);
 const boxGeometry = new T.BoxGeometry(1,1,1);
+const sleeveDepth = .073;
+const sleevePanelThickness = .008;
 function panel(parent, material, x,y,z,w,h,d) {
   const mesh = new T.Mesh(boxGeometry,material);
   mesh.position.set(x,y,z);
   mesh.scale.set(w,h,d);
+  mesh.castShadow = true;
+  mesh.receiveShadow = true;
   parent.add(mesh);
   return mesh;
 }
 function sleeve(index) {
   const mat = coverMaterials(index);
   const group = new T.Group();
-  const depth = .073;
+  const depth = sleeveDepth;
   // The front and back are separate panels. The right edge is a hollow opening.
-  panel(group,[mat.paper,mat.paper,mat.paper,mat.paper,mat.front,mat.inside],0,0,depth/2,1,1,.008);
-  panel(group,[mat.paper,mat.paper,mat.paper,mat.paper,mat.inside,mat.back],0,0,-depth/2,1,1,.008);
+  panel(group,[mat.paper,mat.paper,mat.paper,mat.paper,mat.front,mat.inside],0,0,depth/2,1,1,sleevePanelThickness);
+  panel(group,[mat.paper,mat.paper,mat.paper,mat.paper,mat.inside,mat.back],0,0,-depth/2,1,1,sleevePanelThickness);
   panel(group,mat.paper,0,.497,0,1,.006,depth);
   panel(group,mat.paper,0,-.497,0,1,.006,depth);
   panel(group,mat.spine,-.497,0,0,.006,1,depth);
@@ -279,12 +262,18 @@ function vinyl(index) {
       }
       ctx.fillStyle=paper; ctx.beginPath(); ctx.arc(384,384,112,0,Math.PI*2); ctx.fill();
       ctx.strokeStyle=color; ctx.beginPath(); ctx.arc(384,384,91,0,Math.PI*2); ctx.stroke();
-      ctx.fillStyle='#37433e'; ctx.font='bold 38px "Microsoft YaHei", sans-serif'; ctx.textAlign='center'; ctx.fillText(albumAt(index).short,384,351,182);
-      ctx.font='22px Consolas'; ctx.fillText(key,384,449);
+      const design = recordDesigns[wrap(index)];
+      ctx.fillStyle=design.ink; ctx.font=recordFont(design,29); ctx.textAlign='center';
+      ctx.fillText(design.title,384,335,182);
+      paintSubjectIcon(ctx,wrap(index),356,350,56);
+      ctx.font='20px Georgia, serif'; ctx.fillText(key,384,449);
     }));
   }
-  const material = new T.MeshBasicMaterial({ map:vinylMaps.get(key), side:T.DoubleSide });
-  return new T.Mesh(discGeometry,material);
+  const material = new T.MeshPhysicalMaterial({ map:vinylMaps.get(key), side:T.DoubleSide, roughness:.3, metalness:.08, clearcoat:.55, clearcoatRoughness:.24 });
+  const mesh = new T.Mesh(discGeometry,material);
+  mesh.castShadow = true;
+  mesh.receiveShadow = true;
+  return mesh;
 }
 const discGeometry = new T.RingGeometry(.008,.5,128);
 const grooveUv = discGeometry.attributes.uv;
@@ -304,6 +293,8 @@ function rebuildSelection() {
   record = vinyl(selected);
   detailRecord = vinyl(selected);
   detailCover = new T.Mesh(plane,coverMaterials(selected).front);
+  detailCover.castShadow = true;
+  detailCover.receiveShadow = true;
   scene.add(record,detailRecord,detailCover);
 }
 
@@ -313,7 +304,6 @@ function resize() {
   const mobile = width <= 600;
   size = Math.min(rect.height * (mobile ? .72 : .80),width * (mobile ? .48 : .254));
   baseline = rect.bottom - rect.height * .06;
-  shelfY = height/2 - baseline + size/2;
   trayRadius = Math.max(size * 4.2, width * .86);
   renderer.setSize(width,height,false);
   camera.aspect=width/height;
@@ -321,6 +311,14 @@ function resize() {
   camera.updateProjectionMatrix();
   tray.scale.set(trayRadius,size*.052,trayRadius);
   surface.position.set(0,height/2-baseline-10+trayRadius*Math.sin(surface.rotation.x),-trayRadius+size*.14);
+  const lightTargetY=height/2-baseline+size*.45;
+  keyLight.position.set(-width*.48,height*.85,size*4);
+  keyLight.target.position.set(0,lightTargetY,-size*.4);
+  fillLight.position.set(width*.7,height*.25,size*2.5);
+  fillLight.target.position.set(0,lightTargetY,0);
+  const shadowExtent=Math.max(width*.72,size*3);
+  Object.assign(keyLight.shadow.camera,{left:-shadowExtent,right:shadowExtent,top:shadowExtent,bottom:-shadowExtent,near:1,far:Math.max(width,height)*8});
+  keyLight.shadow.camera.updateProjectionMatrix();
   dirty=true;
 }
 window.addEventListener('resize',resize);
@@ -333,7 +331,8 @@ function updateShelf() {
   const count = document.createElement('small');
   count.textContent = album.people.length + ui(' 位校友',' alumni');
   $('open').append(count);
-  for (const [i, tick] of [...$('timeline').children].entries()) {
+  updateTuner();
+  for (const [i, tick] of [...$('timeline').querySelectorAll(':scope > button')].entries()) {
     if (label(i) === label(selected)) tick.setAttribute('aria-current','true');
     else tick.removeAttribute('aria-current');
   }
@@ -358,10 +357,109 @@ for(const { id, title, short } of albums) {
   $('timeline').append(button);
 }
 
+const timeline = $('timeline');
+const tunerGlass = document.createElement('span');
+tunerGlass.className = 'tuner-glass';
+tunerGlass.setAttribute('aria-hidden','true');
+const tuner = document.createElement('input');
+tuner.type = 'range';
+tuner.className = 'tuner-input';
+tuner.min = '0';
+tuner.max = String(albums.length - 1);
+tuner.step = '.001';
+tuner.setAttribute('aria-label',ui('拖动切换唱片','Drag to tune the record'));
+timeline.append(tunerGlass,tuner);
+// Refract an aligned copy of the actual scale through the SVG lens.
+// Filtering this layer works without Chromium-only backdrop-filter URLs.
+const tunerOptics = document.createElement('span');
+tunerOptics.className = 'tuner-optics';
+const tunerPrint = document.createElement('span');
+tunerPrint.className = 'tuner-print';
+tunerPrint.inert = true;
+const refractedTicks = [...timeline.querySelectorAll(':scope > button')].map(button=>{
+  const copy = button.cloneNode(true);
+  copy.tabIndex = -1;
+  tunerPrint.append(copy);
+  return copy;
+});
+tunerOptics.append(tunerPrint);
+tunerGlass.append(tunerOptics);
+const tunerLabel = document.createElement('span');
+tunerLabel.className = 'tuner-label';
+tunerGlass.append(tunerLabel);
+let tunerPosition = (wrap(selected) + .5) / albums.length;
+let tunerDestination = tunerPosition;
+let tunerVelocity = 0;
+function fitTuner() {
+  const style = getComputedStyle(timeline);
+  const railWidth = timeline.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+  timeline.style.setProperty('--tuner-rail-width',railWidth+'px');
+  timeline.style.setProperty('--tuner-cell-width',railWidth/albums.length+'px');
+}
+const tunerSizeObserver = new ResizeObserver(fitTuner);
+tunerSizeObserver.observe(timeline);
+fitTuner();
+if(window.AlumniGlassLens) {
+  try { new window.AlumniGlassLens(tunerOptics); }
+  catch { tunerOptics.remove(); }
+}
+function animateTuner(elapsed) {
+  if(reduced.matches || timeline.classList.contains('is-dragging')) {
+    tunerPosition = tunerDestination; tunerVelocity = 0;
+  } else {
+    const dt = Math.min(elapsed,32) / 1000;
+    tunerVelocity += ((tunerDestination-tunerPosition)*260-tunerVelocity*25)*dt;
+    tunerPosition += tunerVelocity*dt;
+    if(Math.abs(tunerDestination-tunerPosition)<.00001 && Math.abs(tunerVelocity)<.0001) {
+      tunerPosition = tunerDestination; tunerVelocity = 0;
+    }
+  }
+  timeline.style.setProperty('--tuner-position',String(tunerPosition));
+}
+function updateTuner() {
+  const value = clamp(wrap(target),0,albums.length - 1);
+  tuner.value = String(value);
+  tuner.setAttribute('aria-valuetext',albumAt(selected).title);
+  tunerDestination = (value + .5) / albums.length;
+  tunerLabel.textContent = albumAt(selected).short;
+  for(const [index,tick] of refractedTicks.entries()) {
+    if(index === wrap(selected)) tick.setAttribute('aria-current','true');
+    else tick.removeAttribute('aria-current');
+  }
+}
+function settleTuner() {
+  timeline.classList.remove('is-dragging');
+  if(mode === 'shelf') chooseTick(Math.round(Number(tuner.value)));
+}
+tuner.addEventListener('input',()=>chooseTick(Number(tuner.value)));
+tuner.addEventListener('change',settleTuner);
+tuner.addEventListener('pointerdown',()=>timeline.classList.add('is-dragging'));
+tuner.addEventListener('pointerup',settleTuner);
+tuner.addEventListener('pointercancel',settleTuner);
+tuner.addEventListener('lostpointercapture',()=>timeline.classList.remove('is-dragging'));
+tuner.addEventListener('blur',settleTuner);
+tuner.addEventListener('keydown',event=>{
+  const direction = {ArrowLeft:-1,ArrowDown:-1,ArrowRight:1,ArrowUp:1}[event.key];
+  if(direction === undefined && event.key !== 'Home' && event.key !== 'End') return;
+  event.preventDefault();
+  event.stopPropagation();
+  const next = event.key === 'Home' ? 0 : event.key === 'End' ? albums.length - 1
+    : clamp(Math.round(Number(tuner.value)) + direction,0,albums.length - 1);
+  chooseTick(next);
+});
+
 const shelfSpacing = .22;
 const centerSpacing = .92;
 
+// Project the sleeve bounds onto the tilted tray normal before placing it.
+const trayNormal = new T.Vector3();
+const sleeveNormal = new T.Vector3();
+const inverseSleeveRotation = new T.Quaternion();
 function placeBoxes(gap) {
+  trayNormal.set(0,1,0).applyQuaternion(surface.quaternion);
+  // Leave room for the sleeve corners inside the circular rim.
+  const pathRadius = trayRadius - size * .65;
+  const clearance = size * .003;
   const keep=new Set();
   const base=Math.round(offset);
   const reach=Math.max(13,Math.ceil(width/size*.5/shelfSpacing)+2);
@@ -379,12 +477,24 @@ function placeBoxes(gap) {
     const spread = Math.min(magnitude,1)*centerSpacing + Math.max(magnitude-1,0)*shelfSpacing;
     const pack = d>.04 ? step(d,0,1) : 0;
     const retreat = gap*(pack*1.23 - (1-pack)*.57);
-    const arc = Math.min(.115, .00067*magnitude*magnitude);
-    group.position.set(size*(sign*spread+retreat),shelfY+size*arc,-size*(.03+turn*.51+Math.min(magnitude,10)*.016));
+    // Treat spacing as arc length so dragging follows the actual tray circle.
+    const angle = size * (sign * spread + retreat) / pathRadius;
     // A small turn keeps the sleeve beside the opening out of the next sleeve.
     const turnBack = d > 0 ? (1-step(d,1,2))*gap*.15 : 0;
-    group.rotation.set(-.024,-sign*(1.53*turn+turnBack),0);
+    // Rotate within the tray plane, then inherit its tilt so the bottom sits flush.
+    group.rotation.set(0,angle-sign*(1.53*turn+turnBack),0);
+    group.quaternion.premultiply(surface.quaternion);
     group.scale.setScalar(size);
+    inverseSleeveRotation.copy(group.quaternion).invert();
+    sleeveNormal.copy(trayNormal).applyQuaternion(inverseSleeveRotation);
+    const support = size * (
+      .5 * Math.abs(sleeveNormal.x) + .5 * Math.abs(sleeveNormal.y) +
+      (sleeveDepth + sleevePanelThickness) / 2 * Math.abs(sleeveNormal.z)
+    );
+    group.position.set(pathRadius * Math.sin(angle), 0, pathRadius * Math.cos(angle))
+      .applyQuaternion(surface.quaternion)
+      .add(surface.position)
+      .addScaledVector(trayNormal, tray.scale.y / 2 + support + clearance);
     lip.visible=!(gap>.9 && index===selected);
   }
   for(const [index,box] of boxes) if(!keep.has(index)) { rack.remove(box.group); boxes.delete(index); }
@@ -407,7 +517,8 @@ function render() {
   const p=progress;
   const gap=segment(p,0,.23);
   const slide=segment(p,.25,.55);
-  const zoom=step(p,.55,.88);
+  const lift=segment(p,.55,.68);
+  const zoom=step(p,.68,.88);
   const reveal=step(p,.75,.89);
   const settle=segment(p,.89,1);
   rack.visible=p<.89;
@@ -420,9 +531,12 @@ function render() {
     const x=extraction.x;
     const y=extraction.y;
     const push=Math.pow(zoom,2.6);
-    // Bring the record up to the camera after it has cleared the sleeve.
-    record.position.set(mix(x,0,ease(zoom)),mix(y,height*.025,ease(zoom)),mix(extraction.z,size*.36,zoom));
-    record.rotation.set(mix(box.rotation.x,0,ease(zoom)),mix(box.rotation.y,0,ease(zoom)),-.53*ease(zoom));
+    // Keep full size and sleeve orientation while sliding out. Move beyond the
+    // entire rack and turntable before centring or enlarging the disc. The same
+    // staged path runs backwards when putting the record away.
+    record.position.set(mix(x,0,ease(zoom)),mix(y,height*.025,ease(zoom)),mix(extraction.z,size*.9,lift));
+    record.quaternion.copy(box.quaternion).slerp(new T.Quaternion(),lift);
+    record.rotateZ(-.53*ease(zoom));
     record.scale.setScalar(mix(size*.93,Math.hypot(width,height)*3.95,push));
   }
   if(p>=.89) positionDetailModels(settle);
@@ -445,6 +559,7 @@ function render() {
 function showDetail() {
   const album = albumAt(selected);
   detail.style.backgroundColor=palette(selected)[1];
+  detail.style.color=palette(selected)[0];
   $('watermark').textContent=label(selected);
   $('edition').textContent=album.people.length+ui(' 位校友',' alumni');
   $('title').textContent=album.title;
@@ -471,34 +586,8 @@ function showDetail() {
   detail.inert=true;
 }
 function showProfile(person, trigger) {
-  if (mode !== 'detail' || profile.open) return;
-  const heading = document.createElement('h2');
-  heading.id = 'profile-title';
-  heading.textContent = person.name;
-  const biography = person.bio.map(text => {
-    const paragraph = document.createElement('p');
-    paragraph.lang = 'zh-CN';
-    paragraph.textContent = text;
-    return paragraph;
-  });
-  const relation = document.createElement('h3');
-  relation.textContent = ui('与东南大学的关系','University connection');
-  const affiliation = document.createElement('p');
-  affiliation.lang = 'zh-CN';
-  affiliation.textContent = person.affiliation;
-  const content = $('profile-content');
-  content.replaceChildren(heading,...biography,relation,affiliation);
-  if (person.photo) {
-    const portrait = new Image();
-    portrait.alt = person.name;
-    portrait.src = '../assets/alumni-portraits/' + person.id + '.webp';
-    portrait.addEventListener('error', () => portrait.remove(), { once:true });
-    content.prepend(portrait);
-  }
-  if (embedded) content.append(archiveLink(person));
-  profile.addEventListener('close', () => trigger.focus({ preventScroll:true }), { once:true });
-  profile.showModal();
-  profile.scrollTop = 0;
+  if(mode !== 'detail')return;
+  personPanel.show(person,trigger);
 }
 function setSpin(value) {
   spin = value;
@@ -521,7 +610,7 @@ function open() {
   dirty=true;
 }
 function close() {
-  if(mode!=='detail' || profile.open) return;
+  if(mode!=='detail' || profile.open || personPanel.expanded) return;
   mode='closing';
   detail.inert=true;
   setSpin(false);
@@ -531,6 +620,7 @@ function close() {
 function frame(now) {
   const elapsed=Math.min(now-lastTime,50);
   lastTime=now;
+  animateTuner(elapsed);
   if(travel) {
     const time=travel.duration?step(now-travel.start,0,travel.duration):1;
     progress=mix(travel.from,travel.to,time);
@@ -588,7 +678,7 @@ stage.addEventListener('wheel',event=>{
   event.preventDefault(); choose(selected+Math.sign(event.deltaX||event.deltaY));
 },{passive:false});
 document.addEventListener('keydown',event=>{
-  if(profile.open) return;
+  if(profile.open || personPanel.expanded) return;
   if(event.key==='Escape') { close(); return; }
   if(mode!=='shelf') return;
   if(event.key==='ArrowLeft'||event.key==='ArrowRight') {

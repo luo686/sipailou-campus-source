@@ -67,7 +67,7 @@ function hallTourMarkup(building) {
         ${scenes.map(([heading, description], index) => `<div class="chapter"${index ? ' hidden' : ''}><h2>${esc(heading)}</h2><p>${esc(description)}</p></div>`).join('')}
       </div>
       ${!hall && photo ? `<button class="tour-photo-button" id="enlarge-photo" type="button">${esc(t('viewPhoto'))} ${siteIcon('maximize', 14)}</button>` : ''}
-      <button class="flame-entry" type="button">${isEnglish ? "Read the building tour" : "重看建筑导览"} ↗</button>
+      <button class="flame-entry" type="button">${isEnglish ? "Read the building tour" : (hall ? "阅读建筑介绍" : "重看建筑导览")} ${hall ? '↓' : '↗'}</button>
       <div class="progress" aria-hidden="true"><i></i></div>
     </div>
   </section>`;
@@ -270,12 +270,19 @@ function mountHallTour(tour) {
     cancelAnimationFrame(frame);
     if (!world) return;
     const { scene, renderer } = world;
+    const geometries=new Set(),materials=new Set(),textures=new Set();
     scene.traverse(object => {
-      object.geometry?.dispose();
-      object.material?.map?.dispose();
-      object.material?.dispose();
-      object.shadow?.dispose();
+      if(object.geometry)geometries.add(object.geometry);
+      for(const material of Array.isArray(object.material)?object.material:[object.material]){
+        if(!material)continue;materials.add(material);
+        if(material.map)textures.add(material.map);
+        if(material.bumpMap)textures.add(material.bumpMap);
+      }
+      object.shadow?.dispose?.();
     });
+    textures.forEach(texture=>texture.dispose());
+    materials.forEach(material=>material.dispose());
+    geometries.forEach(geometry=>geometry.dispose());
     renderer.dispose();
     renderer.forceContextLoss();
   };

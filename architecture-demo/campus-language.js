@@ -14,7 +14,7 @@ const CampusLanguage = (() => {
     campusAffiliation: ['东南大学 · 四牌楼校区', 'Southeast University · Sipailou Campus'],
     campus: ['四牌楼校区', 'Sipailou Campus'],
     versionHistory: ['历史版本', 'Version history'],
-    previousVersion: ['进入 1.2', 'Open 1.2'],
+    previousVersion: ['进入 1.3', 'Open 1.3'],
     home: ['首页', 'Home'],
     buildings: ['校园建筑', 'Campus Buildings'],
     navigation: ['主导航', 'Main navigation'],

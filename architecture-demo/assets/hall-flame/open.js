@@ -1,5 +1,7 @@
 let hallReaderAssets;
 async function openBuildingFlame(opener, english, building) {
+  const article=document.querySelector('.hall-article-mount');
+  if(building?.id==='hall'&&!english&&article){window.scrollTo({top:article.getBoundingClientRect().top+scrollY,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});return;}
   if (document.querySelector('.flame-dialog')) return;
   building ||= buildings.find(b => b.id === document.querySelector('.hall-tour')?.dataset.building);
   if (!building) return;
@@ -73,6 +75,7 @@ function openBuildingArrival() {
   if (!id) { flameRoute = null; return; }
   if (id === flameRoute) return;
   flameRoute = id;
+  if(id==='hall'&&!isEnglish)return;
   const building = buildings.find(b => b.id === id);
   if (building) openBuildingFlame(tour.querySelector('.flame-entry'), isEnglish, building);
 }

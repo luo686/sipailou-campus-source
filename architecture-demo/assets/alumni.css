@@ -161,7 +161,7 @@ dialog.alumni-extraction {
 .alumni-records-frame {
   display: block;
   width: 100%;
-  height: calc(100svh - 120px - env(safe-area-inset-bottom, 0px));
+  height: calc(100svh - 121px - env(safe-area-inset-bottom, 0px));
   min-height: 360px;
   border: 0;
   background: #fffdf9;
