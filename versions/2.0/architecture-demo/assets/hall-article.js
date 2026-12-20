@@ -3,22 +3,39 @@
 // Render the approved article in its own style scope, using the page's native scroll.
 let hallArticleContent;
 let hallArticleFonts;
-const hallArticleAssetURL=new URL('hall-article/content.js?v=review21',document.currentScript?.src||new URL('assets/hall-article.js?v=review21',location.href)).href;
+const hallArticleAssetURL=new URL('hall-article/content.js?v=18',document.currentScript?.src||new URL('assets/hall-article.js?v=18',location.href)).href;
 function loadHallArticleContent() {
-  if(window.CampusHallArticleContent?.version===17)return Promise.resolve(window.CampusHallArticleContent);
+  if(window.CampusHallArticleContent?.version===18)return Promise.resolve(window.CampusHallArticleContent);
   return new Promise((resolve,reject)=>{
     const script=document.createElement('script');
     script.async=true;script.src=hallArticleAssetURL;
     script.onload=()=>{
       script.remove();
       const content=window.CampusHallArticleContent;
-      if(content?.version!==17||!Array.isArray(content.fonts)||!Array.isArray(content.scripts))return reject(Error('Invalid hall article content'));
+      if(content?.version!==18||!Array.isArray(content.fonts)||!Array.isArray(content.scripts))return reject(Error('Invalid hall article content'));
       resolve(content);
     };
     script.onerror=()=>{script.remove();reject(Error('Hall article content could not be loaded'));};
     document.head.append(script);
   });
 }
+function prepareHallArticle() {
+  hallArticleContent ||= loadHallArticleContent().catch(error => {
+    hallArticleContent = null;
+    throw error;
+  });
+  return hallArticleContent;
+}
+
+// Warm the small text payload without loading photos, fonts or the map.
+if (location.hash === '#building/hall') {
+  prepareHallArticle().catch(() => {});
+} else if (!navigator.connection?.saveData && (!location.hash || location.hash === '#home')) {
+  const warm = () => prepareHallArticle().catch(() => {});
+  if (window.requestIdleCallback) requestIdleCallback(warm, {timeout: 2000});
+  else setTimeout(warm, 1200);
+}
+
 function mountHallArticle(host) {
   if (!host) return;
   host.dataset.articleState='loading';
@@ -62,22 +79,22 @@ function mountHallArticle(host) {
     nativeDocument.body.classList.remove('hall-article-reading');
     host.article = null;
   };
-  hallArticleContent ||= loadHallArticleContent().catch(error=>{hallArticleContent=null;throw error;});
-  hallArticleContent.then(async content=>{
+  prepareHallArticle();
+  hallArticleContent.then(content=>{
     if(signal.aborted)return;
     shadow=host.attachShadow({mode:'open'});
     const style=nativeDocument.createElement('style');style.textContent=':host{display:block;min-width:0}'+content.style+'.article-body:not(.article-in-view) .floating-visit,.article-body:not(.article-in-view) .viewport-diffusion{visibility:hidden}';
     body=nativeDocument.createElement('div');body.className='article-body motion-pending';body.innerHTML=content.body;
     shadow.append(style,body);host.replaceChildren();
-    // Register embedded faces on the document for browsers that do not resolve
-    // @font-face declarations inside a shadow stylesheet.
-    hallArticleFonts ||= Promise.all(content.fonts.map(font=>{
-      const face=new FontFace(font.family,font.source,{weight:font.weight,style:font.style,display:'swap'});
+    // Keep the fallback typeface visible while each face loads independently.
+    hallArticleFonts ||= content.fonts.map(font => {
+      const face = new FontFace(font.family, font.source, {
+        weight: font.weight, style: font.style, display: 'swap'
+      });
       nativeDocument.fonts.add(face);
-      return face.load().catch(error=>{nativeDocument.fonts.delete(face);throw error;});
-    })).catch(error=>{hallArticleFonts=null;throw error;});
-    await hallArticleFonts;
-    if(signal.aborted)return;
+      face.load().catch(() => nativeDocument.fonts.delete(face));
+      return face;
+    });
     const state={};
     const scopedWindow=new Proxy(nativeWindow,{
       get(target,key){
@@ -124,6 +141,7 @@ function mountHallArticle(host) {
         scopedDocument,scopedWindow,(type,callback,options)=>listen(nativeWindow,type,callback,options),nativeWindow.removeEventListener.bind(nativeWindow),raf,cancelFrame,later,clearLater,media
       );
     }
+    body.classList.remove('motion-pending');
     host.article={root:shadow,get readingMotion(){return state.hallReadingMotion;},get scrollReveal(){return state.hallScrollReveal;}};
     host.dataset.articleState='ready';
     listen(nativeWindow,'scroll',readingState,{passive:true});listen(nativeWindow,'resize',readingState);
